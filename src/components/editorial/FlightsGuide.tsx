@@ -10,13 +10,13 @@ export default function FlightsGuide({ locale }: Props) {
       <header className="not-prose mb-8 pb-6 border-b border-arena-100">
         <h2 className="font-display text-3xl md:text-4xl font-bold text-arena-900 mb-3">
           {t3(locale,
-            "Guia completa: Vuelos baratos en Mexico 2026",
+            "Guía completa: Vuelos baratos en México 2026",
             "Complete guide: Cheap flights in Mexico 2026"
           )}
         </h2>
         <p className="text-arena-500 text-lg">
           {t3(locale,
-            "Todo lo que necesitas saber sobre aerolineas mexicanas, aeropuertos, temporadas, precios y tips para encontrar el vuelo mas economico dentro de Mexico y desde el extranjero.",
+            "Todo lo que necesitas saber sobre aerolíneas mexicanas, aeropuertos, temporadas, precios y tips para encontrar el vuelo más económico dentro de México y desde el extranjero.",
             "Everything you need to know about Mexican airlines, airports, seasons, prices and tips to find the cheapest flight within Mexico and from abroad."
           )}
         </p>
@@ -25,13 +25,13 @@ export default function FlightsGuide({ locale }: Props) {
       <section className="mb-10">
         <h3 className="font-display text-2xl font-bold text-arena-900 mb-4">
           {t3(locale,
-            "Principales aerolineas mexicanas",
+            "Principales aerolíneas mexicanas",
             "Main Mexican airlines"
           )}
         </h3>
         <p className="text-arena-700 leading-relaxed mb-4">
           {t3(locale,
-            "Mexico cuenta con tres aerolineas nacionales principales ademas de varias regionales. Entender las diferencias entre ellas es clave para elegir el vuelo correcto segun tu presupuesto y necesidades.",
+            "México cuenta con tres aerolíneas nacionales principales además de varias regionales. Entender las diferencias entre ellas es clave para elegir el vuelo correcto según tu presupuesto y necesidades.",
             "Mexico has three main national airlines plus several regional ones. Understanding the differences between them is key to picking the right flight for your budget and needs."
           )}
         </p>
@@ -41,7 +41,7 @@ export default function FlightsGuide({ locale }: Props) {
             <h4 className="font-display font-bold text-terracotta-700 mb-2">✈️ Volaris</h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "Aerolinea de bajo costo lider en Mexico. Opera mas de 70 destinos domesticos e internacionales (Estados Unidos, Centroamerica). Su modelo es de tarifa base economica con extras por equipaje y asignacion de asiento. Ideal para viajes cortos con poco equipaje. Hub principal en CDMX, Guadalajara, Tijuana y Cancun.",
+                "Aerolínea de bajo costo líder en México. Opera más de 70 destinos domésticos e internacionales (Estados Unidos, Centroamerica). Su modelo es de tarifa base económica con extras por equipaje y asignacion de asiento. Ideal para viajes cortos con poco equipaje. Hub principal en CDMX, Guadalajara, Tijuana y Cancún.",
                 "Leading low-cost airline in Mexico. Operates over 70 domestic and international destinations (US, Central America). Uses a low base fare model with extras for baggage and seat selection. Ideal for short trips with light luggage. Main hubs in Mexico City, Guadalajara, Tijuana and Cancun."
               )}
             </p>
@@ -50,7 +50,7 @@ export default function FlightsGuide({ locale }: Props) {
             <h4 className="font-display font-bold text-azul-700 mb-2">✈️ VivaAerobus</h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "La segunda aerolinea de bajo costo mexicana. Base en Monterrey. Destaca por ofertas y promociones frecuentes con vuelos desde 199 MXN en ventas especiales. Opera en aeropuertos secundarios (como AIFA en CDMX) donde las tasas son menores. Cobra por todo lo extra, incluyendo escoger asiento o equipaje de mano mayor a 10 kg.",
+                "La segunda aerolínea de bajo costo mexicana. Base en Monterrey. Destaca por ofertas y promociones frecuentes con vuelos desde 199 MXN en ventas especiales. Opera en aeropuertos secundarios (como AIFA en CDMX) donde las tasas son menores. Cobra por todo lo extra, incluyendo escoger asiento o equipaje de mano mayor a 10 kg.",
                 "Mexico's second low-cost airline. Based in Monterrey. Known for frequent deals with flights from 199 MXN on flash sales. Uses secondary airports (like AIFA in CDMX) with lower fees. Charges extra for everything, including seat selection or carry-on over 10 kg."
               )}
             </p>
@@ -59,7 +59,7 @@ export default function FlightsGuide({ locale }: Props) {
             <h4 className="font-display font-bold text-jade-700 mb-2">✈️ Aeromexico</h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "Aerolinea de bandera. Servicio completo con equipaje facturado incluido, alimentos a bordo en rutas largas, y programa de viajero frecuente (Aeromexico Rewards, antes Club Premier). Miembro de SkyTeam: acumula millas con Delta, Air France, KLM. Vuelos internacionales a Europa, Asia y Sudamerica. Hub en el AICM y Monterrey.",
+                "Aerolínea de bandera. Servicio completo con equipaje facturado incluido, alimentos a bordo en rutas largas, y programa de viajero frecuente (Aeroméxico Rewards, antes Club Premier). Miembro de SkyTeam: acumula millas con Delta, Air France, KLM. Vuelos internacionales a Europa, Asia y Sudamérica. Hub en el AICM y Monterrey.",
                 "Flag carrier. Full service with checked baggage included, onboard meals on long routes, and frequent flyer program (Aeromexico Rewards). SkyTeam member: earn miles with Delta, Air France, KLM. International flights to Europe, Asia and South America. Hub at AICM and Monterrey."
               )}
             </p>
@@ -68,7 +68,7 @@ export default function FlightsGuide({ locale }: Props) {
             <h4 className="font-display font-bold text-oro-700 mb-2">✈️ TAR Aerolineas</h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "Aerolinea regional con base en Queretaro. Conecta ciudades medianas que las grandes aerolineas no cubren (Puebla, Morelia, Durango, Ciudad del Carmen, Villahermosa). Precios competitivos y vuelos sin escalas entre ciudades regionales, evitando tener que conectar por CDMX.",
+                "Aerolínea regional con base en Querétaro. Conecta ciudades medianas que las grandes aerolíneas no cubren (Puebla, Morelia, Durango, Ciudad del Carmen, Villahermosa). Precios competitivos y vuelos sin escalas entre ciudades regionales, evitando tener que conectar por CDMX.",
                 "Regional airline based in Querétaro. Connects mid-sized cities the big airlines don't cover (Puebla, Morelia, Durango, Villahermosa). Competitive prices and non-stop flights between regional cities, avoiding connections through CDMX."
               )}
             </p>
@@ -77,7 +77,7 @@ export default function FlightsGuide({ locale }: Props) {
 
         <p className="text-arena-700 leading-relaxed">
           {t3(locale,
-            "Tambien operan en Mexico aerolineas internacionales como American Airlines, Delta, United, Copa, Iberia, Air France, Lufthansa, KLM y Air Canada, principalmente en rutas internacionales. Para vuelos domesticos, casi todo el mercado lo manejan Volaris, VivaAerobus y Aeromexico.",
+            "También operan en México aerolíneas internacionales como American Airlines, Delta, United, Copa, Iberia, Air France, Lufthansa, KLM y Air Canadá, principalmente en rutas internacionales. Para vuelos domésticos, casi todo el mercado lo manejan Volaris, VivaAerobus y Aeroméxico.",
             "Also operating in Mexico are international carriers like American Airlines, Delta, United, Copa, Iberia, Air France, Lufthansa, KLM and Air Canada, mostly on international routes. For domestic flights, almost the entire market is handled by Volaris, VivaAerobus and Aeromexico."
           )}
         </p>
@@ -86,54 +86,54 @@ export default function FlightsGuide({ locale }: Props) {
       <section className="mb-10">
         <h3 className="font-display text-2xl font-bold text-arena-900 mb-4">
           {t3(locale,
-            "Aeropuertos principales de Mexico",
+            "Aeropuertos principales de México",
             "Mexico's main airports"
           )}
         </h3>
         <p className="text-arena-700 leading-relaxed mb-4">
           {t3(locale,
-            "Mexico tiene mas de 60 aeropuertos comerciales. Para vuelos internacionales y conexiones, estos son los mas relevantes:",
+            "México tiene más de 60 aeropuertos comerciales. Para vuelos internacionales y conexiones, estos son los más relevantes:",
             "Mexico has over 60 commercial airports. For international flights and connections, these are the most relevant:"
           )}
         </p>
         <ul className="space-y-3 text-arena-700">
           <li>
-            <strong>{t3(locale, "AICM (Ciudad de Mexico) - MEX:", "AICM (Mexico City) - MEX:")}</strong>{" "}
+            <strong>{t3(locale, "AICM (Ciudad de México) - MEX:", "AICM (Mexico City) - MEX:")}</strong>{" "}
             {t3(locale,
-              "El mas grande y concurrido del pais. Hub internacional con vuelos directos a Europa, Asia y America. Dos terminales conectadas por Aerotren. Saturado en horas pico; llega 3 horas antes para internacionales.",
+              "El más grande y concurrido del país. Hub internacional con vuelos directos a Europa, Asia y América. Dos terminales conectadas por Aerotren. Saturado en horas pico; llega 3 horas antes para internacionales.",
               "The largest and busiest in the country. International hub with direct flights to Europe, Asia and the Americas. Two terminals connected by Aerotren. Crowded at peak hours; arrive 3 hours early for international flights."
             )}
           </li>
           <li>
-            <strong>{t3(locale, "AIFA (Santa Lucia) - NLU:", "AIFA (Santa Lucia) - NLU:")}</strong>{" "}
+            <strong>{t3(locale, "AIFA (Santa Lucía) - NLU:", "AIFA (Santa Lucia) - NLU:")}</strong>{" "}
             {t3(locale,
-              "Aeropuerto alterno al norte de CDMX inaugurado en 2022. Muy usado por VivaAerobus, Volaris y algunas internacionales. Menos congestionado pero lejos del centro (45-90 minutos en taxi). Tarifas aeroportuarias mas bajas, por lo que los vuelos suelen ser mas baratos.",
+              "Aeropuerto alterno al norte de CDMX inaugurado en 2022. Muy usado por VivaAerobus, Volaris y algunas internacionales. Menos congestionado pero lejos del centro (45-90 minutos en taxi). Tarifas aeroportuarias más bajas, por lo que los vuelos suelen ser más baratos.",
               "Alternative airport north of Mexico City, opened in 2022. Heavily used by VivaAerobus, Volaris and some international carriers. Less congested but far from downtown (45-90 min by taxi). Lower airport fees, so flights are often cheaper."
             )}
           </li>
           <li>
-            <strong>{t3(locale, "Cancun - CUN:", "Cancun - CUN:")}</strong>{" "}
+            <strong>{t3(locale, "Cancún - CUN:", "Cancun - CUN:")}</strong>{" "}
             {t3(locale,
-              "El segundo aeropuerto mas importante. Puerta de entrada al Caribe Mexicano (Riviera Maya, Tulum, Playa del Carmen, Cozumel, Holbox). Vuelos directos a Europa, America Latina, Estados Unidos y Canada. Cuatro terminales; Volaris y VivaAerobus en Terminal 4.",
+              "El segundo aeropuerto más importante. Puerta de entrada al Caribe Mexicano (Riviera Maya, Tulum, Playa del Carmen, Cozumel, Holbox). Vuelos directos a Europa, América Latina, Estados Unidos y Canadá. Cuatro terminales; Volaris y VivaAerobus en Terminal 4.",
               "The second most important airport. Gateway to the Mexican Caribbean (Riviera Maya, Tulum, Playa del Carmen, Cozumel, Holbox). Direct flights to Europe, Latin America, US and Canada. Four terminals; Volaris and VivaAerobus at Terminal 4."
             )}
           </li>
           <li>
             <strong>{t3(locale, "Guadalajara - GDL:", "Guadalajara - GDL:")}</strong>{" "}
             {t3(locale,
-              "Tercer aeropuerto del pais. Hub importante para vuelos a Estados Unidos (California, Texas, Illinois) por la gran comunidad mexicana en esos estados. Base de operaciones de Volaris.",
+              "Tercer aeropuerto del país. Hub importante para vuelos a Estados Unidos (California, Texas, Illinois) por la gran comunidad mexicana en esos estados. Base de operaciones de Volaris.",
               "Third busiest airport. Important hub for US flights (California, Texas, Illinois) due to the large Mexican community in those states. Volaris operations base."
             )}
           </li>
           <li>
             <strong>{t3(locale, "Los Cabos - SJD:", "Los Cabos - SJD:")}</strong>{" "}
             {t3(locale,
-              "Destino premium en Baja California Sur. Vuelos directos desde Estados Unidos (Los Angeles, Dallas, Houston, Denver). Alta demanda de diciembre a abril.",
+              "Destino premium en Baja California Sur. Vuelos directos desde Estados Unidos (Los Ángeles, Dallas, Houston, Denver). Alta demanda de diciembre a abril.",
               "Premium destination in Baja California Sur. Direct flights from the US. High demand December to April."
             )}
           </li>
           <li>
-            <strong>{t3(locale, "Monterrey - MTY, Tijuana - TIJ, Merida - MID, Puerto Vallarta - PVR:", "Monterrey - MTY, Tijuana - TIJ, Merida - MID, Puerto Vallarta - PVR:")}</strong>{" "}
+            <strong>{t3(locale, "Monterrey - MTY, Tijuana - TIJ, Mérida - MID, Puerto Vallarta - PVR:", "Monterrey - MTY, Tijuana - TIJ, Merida - MID, Puerto Vallarta - PVR:")}</strong>{" "}
             {t3(locale,
               "Otros aeropuertos importantes con vuelos internacionales. Tijuana destaca por el CBX (Cross Border Xpress) que conecta directamente con San Diego caminando.",
               "Other major airports with international flights. Tijuana stands out for the CBX (Cross Border Xpress) connecting directly to San Diego on foot."
@@ -145,13 +145,13 @@ export default function FlightsGuide({ locale }: Props) {
       <section className="mb-10">
         <h3 className="font-display text-2xl font-bold text-arena-900 mb-4">
           {t3(locale,
-            "Como encontrar vuelos baratos a Mexico",
+            "Cómo encontrar vuelos baratos a México",
             "How to find cheap flights to Mexico"
           )}
         </h3>
         <p className="text-arena-700 leading-relaxed mb-4">
           {t3(locale,
-            "Encontrar tarifas bajas requiere un poco de estrategia. Estos son los principios que mejor funcionan para vuelos dentro de Mexico y desde el extranjero:",
+            "Encontrar tarifas bajas requiere un poco de estrategia. Estos son los principios que mejor funcionan para vuelos dentro de México y desde el extranjero:",
             "Finding low fares takes a bit of strategy. These are the principles that work best for flights within Mexico and from abroad:"
           )}
         </p>
@@ -159,11 +159,11 @@ export default function FlightsGuide({ locale }: Props) {
         <div className="not-prose space-y-4 my-6">
           <div className="p-5 bg-arena-50 rounded-xl border border-arena-100">
             <h4 className="font-display font-bold text-arena-900 mb-2">
-              📅 {t3(locale, "Reserva con anticipacion, pero no demasiada", "Book ahead, but not too far")}
+              📅 {t3(locale, "Reserva con anticipación, pero no demasiada", "Book ahead, but not too far")}
             </h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "Para vuelos domesticos, la ventana optima es entre 4 y 8 semanas antes del viaje. Para internacionales, entre 2 y 5 meses. Comprar con menos de 2 semanas suele ser mas caro, pero comprar con mas de 6 meses tambien puede serlo porque las aerolineas no han liberado tarifas bajas.",
+                "Para vuelos domésticos, la ventana optima es entre 4 y 8 semanas antes del viaje. Para internacionales, entre 2 y 5 meses. Comprar con menos de 2 semanas suele ser más caro, pero comprar con más de 6 meses también puede serlo porque las aerolíneas no han liberado tarifas bajas.",
                 "For domestic flights, the sweet spot is 4 to 8 weeks before the trip. For international, 2 to 5 months. Buying less than 2 weeks out is usually pricier, but buying more than 6 months out can also be expensive because airlines haven't released low fares yet."
               )}
             </p>
@@ -174,7 +174,7 @@ export default function FlightsGuide({ locale }: Props) {
             </h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "Los martes, miercoles y sabados son los dias mas baratos para volar en Mexico. Los viernes y domingos son los mas caros porque concentran la demanda de viajes de fin de semana. Una diferencia de un dia puede ahorrarte 500-1,500 MXN.",
+                "Los martes, miércoles y sábados son los días más baratos para volar en México. Los viernes y domingos son los más caros porque concentran la demanda de viajes de fin de semana. Una diferencia de un día puede ahorrarte 500-1,500 MXN.",
                 "Tuesdays, Wednesdays and Saturdays are the cheapest days to fly in Mexico. Fridays and Sundays are the most expensive due to weekend demand. A one-day shift can save 500-1,500 MXN."
               )}
             </p>
@@ -185,7 +185,7 @@ export default function FlightsGuide({ locale }: Props) {
             </h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "En CDMX, comparar AICM vs AIFA o Toluca (TLC) puede cambiar el precio 30-40%. En el Caribe, Cancun vs Cozumel (CZM) vs Merida (MID) dan opciones muy distintas. Para Puerto Vallarta, tambien revisa Tepic (TPQ) si tu destino final es la Riviera Nayarit.",
+                "En CDMX, comparar AICM vs AIFA o Toluca (TLC) puede cambiar el precio 30-40%. En el Caribe, Cancún vs Cozumel (CZM) vs Mérida (MID) dan opciones muy distintas. Para Puerto Vallarta, también revisa Tepic (TPQ) si tu destino final es la Riviera Nayarit.",
                 "In Mexico City, comparing AICM vs AIFA or Toluca (TLC) can change price by 30-40%. In the Caribbean, Cancun vs Cozumel (CZM) vs Merida (MID) offer very different options."
               )}
             </p>
@@ -196,7 +196,7 @@ export default function FlightsGuide({ locale }: Props) {
             </h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "Un vuelo de Volaris o VivaAerobus de 499 MXN puede convertirse en 1,500 MXN al agregar maleta documentada, equipaje de mano grande y asiento. Siempre calcula el precio final con los extras que realmente vas a necesitar antes de comparar con Aeromexico (que incluye todo eso).",
+                "Un vuelo de Volaris o VivaAerobus de 499 MXN puede convertirse en 1,500 MXN al agregar maleta documentada, equipaje de mano grande y asiento. Siempre calcula el precio final con los extras que realmente vas a necesitar antes de comparar con Aeroméxico (que incluye todo eso).",
                 "A 499 MXN flight on Volaris or VivaAerobus can become 1,500 MXN once you add checked bag, large carry-on and seat. Always calculate the final price with the extras you really need before comparing with Aeromexico (which bundles them in)."
               )}
             </p>
@@ -207,7 +207,7 @@ export default function FlightsGuide({ locale }: Props) {
             </h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "Configura alertas de precio en Google Flights o Skyscanner para la ruta que te interesa. Si tus fechas son flexibles, la vista de calendario del mes completo muestra los dias mas baratos. Mover el vuelo uno o dos dias puede significar ahorros del 25% o mas.",
+                "Configura alertas de precio en Google Flights o Skyscanner para la ruta que te interesa. Si tus fechas son flexibles, la vista de calendario del mes completo muestra los días más baratos. Mover el vuelo uno o dos días puede significar ahorros del 25% o más.",
                 "Set up price alerts on Google Flights or Skyscanner for your route. If dates are flexible, the full-month calendar view shows cheapest days. Shifting by one or two days can mean 25%+ savings."
               )}
             </p>
@@ -218,24 +218,24 @@ export default function FlightsGuide({ locale }: Props) {
       <section className="mb-10">
         <h3 className="font-display text-2xl font-bold text-arena-900 mb-4">
           {t3(locale,
-            "Mejores y peores epocas para volar",
+            "Mejores y peores épocas para volar",
             "Best and worst times to fly"
           )}
         </h3>
         <p className="text-arena-700 leading-relaxed mb-4">
           {t3(locale,
-            "Mexico tiene temporadas muy marcadas. Evitar las temporadas altas puede reducir el precio de un vuelo a la mitad.",
+            "México tiene temporadas muy marcadas. Evitar las temporadas altas puede reducir el precio de un vuelo a la mitad.",
             "Mexico has distinct seasons. Avoiding peak periods can halve your flight price."
           )}
         </p>
         <div className="not-prose grid grid-cols-1 md:grid-cols-3 gap-4 my-6">
           <div className="p-5 bg-red-50 rounded-xl border border-red-200">
             <h4 className="font-display font-bold text-red-700 mb-2">
-              {t3(locale, "🔴 Temporada alta (mas caro)", "🔴 Peak season (most expensive)")}
+              {t3(locale, "🔴 Temporada alta (más caro)", "🔴 Peak season (most expensive)")}
             </h4>
             <p className="text-sm text-arena-700">
               {t3(locale,
-                "Semana Santa (marzo o abril), verano (julio-agosto), Dia de Muertos (1-2 nov), Navidad-Ano Nuevo (20 dic-6 ene), Spring Break (marzo).",
+                "Semana Santa (marzo o abril), verano (julio-agosto), Día de Muertos (1-2 nov), Navidad-Ano Nuevo (20 dic-6 ene), Spring Break (marzo).",
                 "Holy Week (March or April), summer (July-August), Day of the Dead (Nov 1-2), Christmas-New Year (Dec 20-Jan 6), Spring Break (March)."
               )}
             </p>
@@ -253,11 +253,11 @@ export default function FlightsGuide({ locale }: Props) {
           </div>
           <div className="p-5 bg-green-50 rounded-xl border border-green-200">
             <h4 className="font-display font-bold text-green-700 mb-2">
-              {t3(locale, "🟢 Temporada baja (mas barato)", "🟢 Low season (cheapest)")}
+              {t3(locale, "🟢 Temporada baja (más barato)", "🟢 Low season (cheapest)")}
             </h4>
             <p className="text-sm text-arena-700">
               {t3(locale,
-                "Septiembre (excepto 15-16), primera quincena de noviembre, finales de enero. Hasta 50% mas barato. Unico riesgo: huracanes en el Caribe de agosto a octubre.",
+                "Septiembre (excepto 15-16), primera quincena de noviembre, finales de enero. Hasta 50% más barato. Único riesgo: huracanes en el Caribe de agosto a octubre.",
                 "September (except 15-16), first half of November, late January. Up to 50% cheaper. Only risk: hurricanes in the Caribbean August-October."
               )}
             </p>
@@ -274,7 +274,7 @@ export default function FlightsGuide({ locale }: Props) {
         </h3>
         <p className="text-arena-700 leading-relaxed mb-4">
           {t3(locale,
-            "Las politicas de equipaje cambian muy seguido, especialmente en aerolineas de bajo costo. Una sorpresa en el aeropuerto puede costarte hasta 1,000 MXN por maleta. Esto es lo general para 2026:",
+            "Las políticas de equipaje cambian muy seguido, especialmente en aerolíneas de bajo costo. Una sorpresa en el aeropuerto puede costarte hasta 1,000 MXN por maleta. Esto es lo general para 2026:",
             "Baggage policies change often, especially on low-cost carriers. A surprise at the airport can cost up to 1,000 MXN per bag. General policy for 2026:"
           )}
         </p>
@@ -282,28 +282,28 @@ export default function FlightsGuide({ locale }: Props) {
           <li>
             <strong>Volaris:</strong>{" "}
             {t3(locale,
-              "Solo incluye un articulo personal que quepa bajo el asiento (bolsa o mochila pequena de hasta 10 kg). El equipaje de mano en compartimento superior y el documentado se pagan aparte. Comprarlos por adelantado en la web es mucho mas barato que en el aeropuerto.",
+              "Solo incluye un artículo personal que quepa bajo el asiento (bolsa o mochila pequeña de hasta 10 kg). El equipaje de mano en compartimento superior y el documentado se pagan aparte. Comprarlos por adelantado en la web es mucho más barato que en el aeropuerto.",
               "Only includes one personal item that fits under the seat (small bag or backpack up to 10 kg). Overhead carry-on and checked bags are paid separately. Pre-purchasing online is much cheaper than at the airport."
             )}
           </li>
           <li>
             <strong>VivaAerobus:</strong>{" "}
             {t3(locale,
-              "Similar a Volaris. Un articulo personal de hasta 10 kg es gratis. Todo lo demas es extra. Revisa el peso exacto antes de llegar al aeropuerto.",
+              "Similar a Volaris. Un artículo personal de hasta 10 kg es gratis. Todo lo demás es extra. Revisa el peso exacto antes de llegar al aeropuerto.",
               "Similar to Volaris. One personal item up to 10 kg is free. Everything else is extra. Check exact weight before the airport."
             )}
           </li>
           <li>
             <strong>Aeromexico:</strong>{" "}
             {t3(locale,
-              "Tarifa Clasica incluye un equipaje de mano (10 kg) y una maleta documentada de 25 kg. Tarifa Basica solo incluye el de mano; la documentada se paga aparte. Siempre confirma segun la tarifa que compraste.",
+              "Tarifa Clásica incluye un equipaje de mano (10 kg) y una maleta documentada de 25 kg. Tarifa Básica solo incluye el de mano; la documentada se paga aparte. Siempre confirma según la tarifa que compraste.",
               "Classic fare includes one carry-on (10 kg) and one checked bag of 25 kg. Basic fare only includes carry-on; checked bag is extra. Always confirm by the exact fare you bought."
             )}
           </li>
           <li>
             <strong>{t3(locale, "Vuelos internacionales:", "International flights:")}</strong>{" "}
             {t3(locale,
-              "Los vuelos a Europa suelen incluir 23 kg documentados. A Estados Unidos depende de la aerolinea; American, Delta y United cobran aparte en tarifa basica.",
+              "Los vuelos a Europa suelen incluir 23 kg documentados. A Estados Unidos depende de la aerolínea; American, Delta y United cobran aparte en tarifa básica.",
               "Flights to Europe usually include 23 kg checked. To the US it depends; American, Delta and United charge extra on basic fare."
             )}
           </li>
@@ -319,13 +319,13 @@ export default function FlightsGuide({ locale }: Props) {
         </h3>
         <p className="text-arena-700 leading-relaxed mb-3">
           {t3(locale,
-            "Para vuelos domesticos dentro de Mexico, los mexicanos solo necesitan identificacion oficial vigente (INE, pasaporte o licencia de conducir). Los extranjeros deben presentar pasaporte.",
+            "Para vuelos domésticos dentro de México, los mexicanos solo necesitan identificación oficial vigente (INE, pasaporte o licencia de conducir). Los extranjeros deben presentar pasaporte.",
             "For domestic flights within Mexico, Mexicans only need valid official ID (INE, passport or driver's license). Foreigners must present their passport."
           )}
         </p>
         <p className="text-arena-700 leading-relaxed">
           {t3(locale,
-            "Para vuelos internacionales hacia Mexico, necesitas pasaporte vigente (con al menos 6 meses de validez desde la fecha de entrada) y, segun tu nacionalidad, posiblemente una visa mexicana. Los ciudadanos de Estados Unidos, Canada, Union Europea, Reino Unido y la mayoria de paises de America Latina no requieren visa para estancias turisticas de hasta 180 dias. Al entrar recibiras la FMM (Forma Migratoria Multiple), que debes conservar hasta tu salida.",
+            "Para vuelos internacionales hacia México, necesitas pasaporte vigente (con al menos 6 meses de validez desde la fecha de entrada) y, según tu nacionalidad, posiblemente una visa mexicana. Los ciudadanos de Estados Unidos, Canadá, Unión Europea, Reino Unido y la mayoría de países de América Latina no requieren visa para estancias turísticas de hasta 180 días. Al entrar recibiras la FMM (Forma Migratoria Múltiple), que debes conservar hasta tu salida.",
             "For international flights to Mexico, you need a valid passport (with at least 6 months validity from entry date) and, depending on nationality, possibly a Mexican visa. Citizens of US, Canada, EU, UK and most Latin American countries don't need a visa for tourist stays up to 180 days. On entry you'll receive the FMM (Multiple Migration Form), which you must keep until departure."
           )}
         </p>

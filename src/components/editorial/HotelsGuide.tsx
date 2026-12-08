@@ -10,13 +10,13 @@ export default function HotelsGuide({ locale }: Props) {
       <header className="not-prose mb-8 pb-6 border-b border-arena-100">
         <h2 className="font-display text-3xl md:text-4xl font-bold text-arena-900 mb-3">
           {t3(locale,
-            "Donde hospedarse en Mexico: guia completa 2026",
+            "Dónde hospedarse en México: guía completa 2026",
             "Where to stay in Mexico: complete 2026 guide"
           )}
         </h2>
         <p className="text-arena-500 text-lg">
           {t3(locale,
-            "Zonas recomendadas por destino, tipos de alojamiento, rangos de precios, temporadas y estrategias para encontrar la mejor relacion calidad-precio en Mexico.",
+            "Zonas recomendadas por destino, tipos de alojamiento, rangos de precios, temporadas y estrategias para encontrar la mejor relación calidad-precio en México.",
             "Recommended areas by destination, types of accommodation, price ranges, seasons, and strategies for finding the best value in Mexico."
           )}
         </p>
@@ -25,13 +25,13 @@ export default function HotelsGuide({ locale }: Props) {
       <section className="mb-10">
         <h3 className="font-display text-2xl font-bold text-arena-900 mb-4">
           {t3(locale,
-            "Tipos de alojamiento en Mexico",
+            "Tipos de alojamiento en México",
             "Types of accommodation in Mexico"
           )}
         </h3>
         <p className="text-arena-700 leading-relaxed mb-4">
           {t3(locale,
-            "Mexico tiene una oferta de hospedaje muy diversa, desde resorts todo incluido de lujo hasta hostales de 200 MXN la noche. Conocer las diferencias te ayudara a elegir lo adecuado para tu viaje:",
+            "México tiene una oferta de hospedaje muy diversa, desde resorts todo incluido de lujo hasta hostales de 200 MXN la noche. Conocer las diferencias te ayudará a elegir lo adecuado para tu viaje:",
             "Mexico has a very diverse lodging scene, from luxury all-inclusive resorts to 200 MXN hostels. Knowing the differences helps you pick what fits your trip:"
           )}
         </p>
@@ -42,7 +42,7 @@ export default function HotelsGuide({ locale }: Props) {
             </h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "Concentrados en Cancun, Riviera Maya, Los Cabos, Puerto Vallarta, Huatulco y Ixtapa. Incluyen habitacion, todas las comidas, bebidas (alcoholicas y no), actividades y entretenimiento. Precios desde 2,500 MXN por persona/noche en temporada baja hasta 10,000+ MXN en Navidad. Ideales si quieres cero preocupaciones y estar en la playa. Marcas: RIU, Iberostar, Barcelo, Palladium, Palace Resorts, Grand Velas, Hyatt Ziva.",
+                "Concentrados en Cancún, Riviera Maya, Los Cabos, Puerto Vallarta, Huatulco y Ixtapa. Incluyen habitación, todas las comidas, bebidas (alcohólicas y no), actividades y entretenimiento. Precios desde 2,500 MXN por persona/noche en temporada baja hasta 10,000+ MXN en Navidad. Ideales si quieres cero preocupaciones y estar en la playa. Marcas: RIU, Iberostar, Barcelo, Palladium, Palace Resorts, Grand Velas, Hyatt Ziva.",
                 "Concentrated in Cancun, Riviera Maya, Los Cabos, Puerto Vallarta, Huatulco and Ixtapa. Include room, all meals, drinks (alcoholic and non), activities and entertainment. Prices from 2,500 MXN per person/night low season to 10,000+ at Christmas. Ideal for zero-hassle beach stays. Brands: RIU, Iberostar, Barcelo, Palladium, Palace Resorts, Grand Velas, Hyatt Ziva."
               )}
             </p>
@@ -53,7 +53,7 @@ export default function HotelsGuide({ locale }: Props) {
             </h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "En ciudades como CDMX, Guadalajara, Monterrey, Merida, Puebla. Abarcan desde cadenas economicas (City Express, Fiesta Inn, Holiday Inn Express) hasta lujo (Four Seasons, St. Regis, W, Las Alcobas). Precios: 900-2,500 MXN en gama media, 3,500-8,000 MXN en lujo. Generalmente solo incluyen desayuno en tarifas mas caras.",
+                "En ciudades como CDMX, Guadalajara, Monterrey, Mérida, Puebla. Abarcan desde cadenas económicas (City Express, Fiesta Inn, Holiday Inn Express) hasta lujo (Four Seasons, St. Regis, W, Las Alcobas). Precios: 900-2,500 MXN en gama media, 3,500-8,000 MXN en lujo. Generalmente solo incluyen desayuno en tarifas más caras.",
                 "In cities like Mexico City, Guadalajara, Monterrey, Merida, Puebla. Range from budget chains (City Express, Fiesta Inn, Holiday Inn Express) to luxury (Four Seasons, St. Regis, W, Las Alcobas). Prices: 900-2,500 MXN mid-range, 3,500-8,000 MXN luxury."
               )}
             </p>
@@ -64,7 +64,7 @@ export default function HotelsGuide({ locale }: Props) {
             </h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "La joya del sector mexicano. Casonas coloniales restauradas con 10-30 habitaciones unicas, decoracion local, servicio personalizado y, a menudo, spa y restaurante de autor. Fuertes en San Miguel de Allende, Oaxaca, Merida, Tulum, Valle de Guadalupe y los Pueblos Magicos. Precios: 2,500-6,000 MXN/noche. Ofrecen la experiencia mas autentica del viaje.",
+                "La joya del sector mexicano. Casonas coloniales restauradas con 10-30 habitaciones únicas, decoracion local, servicio personalizado y, a menudo, spa y restaurante de autor. Fuertes en San Miguel de Allende, Oaxaca, Mérida, Tulum, Valle de Guadalupe y los Pueblos Mágicos. Precios: 2,500-6,000 MXN/noche. Ofrecen la experiencia más auténtica del viaje.",
                 "The gem of Mexican lodging. Restored colonial buildings with 10-30 unique rooms, local decor, personalized service and often spa and signature restaurant. Strong in San Miguel de Allende, Oaxaca, Merida, Tulum, Valle de Guadalupe and Pueblos Magicos. Prices: 2,500-6,000 MXN/night. Most authentic travel experience."
               )}
             </p>
@@ -75,7 +75,7 @@ export default function HotelsGuide({ locale }: Props) {
             </h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "Muy popular en Mexico, especialmente en CDMX (Roma, Condesa, Polanco), Oaxaca, Merida y Playa del Carmen. Precios 30-50% mas bajos que hoteles equivalentes para estancias de 4+ noches. Ideal para familias o grupos que quieran cocina propia. Verifica el registro del anfitrion y las resenas recientes. En algunas zonas hay regulacion reciente.",
+                "Muy popular en México, especialmente en CDMX (Roma, Condesa, Polanco), Oaxaca, Mérida y Playa del Carmen. Precios 30-50% más bajos que hoteles equivalentes para estancias de 4+ noches. Ideal para familias o grupos que quieran cocina propia. Verifica el registro del anfitrion y las reseñas recientes. En algunas zonas hay regulacion reciente.",
                 "Very popular in Mexico, especially in Mexico City (Roma, Condesa, Polanco), Oaxaca, Merida and Playa del Carmen. 30-50% cheaper than equivalent hotels for 4+ night stays. Ideal for families or groups wanting kitchen access. Check host registration and recent reviews. Some areas have new regulations."
               )}
             </p>
@@ -86,18 +86,18 @@ export default function HotelsGuide({ locale }: Props) {
             </h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "Opcion para mochileros con buena relacion calidad-precio. Cama en dormitorio: 200-500 MXN. Habitaciones privadas: 500-1,200 MXN. Muy desarrollados en San Cristobal de las Casas, Oaxaca, Playa del Carmen, CDMX, Puerto Escondido. Mundo Joven y Selina son redes confiables con presencia en varias ciudades.",
+                "Opción para mochileros con buena relación calidad-precio. Cama en dormitorio: 200-500 MXN. Habitaciones privadas: 500-1,200 MXN. Muy desarrollados en San Cristóbal de las Casas, Oaxaca, Playa del Carmen, CDMX, Puerto Escondido. Mundo Joven y Selina son redes confiables con presencia en varias ciudades.",
                 "Option for backpackers with great value. Dorm bed: 200-500 MXN. Private rooms: 500-1,200 MXN. Very developed in San Cristobal de las Casas, Oaxaca, Playa del Carmen, Mexico City, Puerto Escondido. Mundo Joven and Selina are reliable networks with presence in multiple cities."
               )}
             </p>
           </div>
           <div className="p-5 bg-azul-50 rounded-xl border border-azul-100">
             <h4 className="font-display font-bold text-azul-700 mb-2">
-              🌵 {t3(locale, "Haciendas, eco-lodges y cabanas", "Haciendas, eco-lodges and cabins")}
+              🌵 {t3(locale, "Haciendas, eco-lodges y cabañas", "Haciendas, eco-lodges and cabins")}
             </h4>
             <p className="text-sm text-arena-700 leading-relaxed">
               {t3(locale,
-                "Para experiencias unicas: haciendas henequeneras en Yucatan, eco-lodges en la selva de Chiapas o Veracruz, cabanas en zonas montanosas como la Sierra de Chihuahua o Valle de Bravo. Precios: 1,500-5,000 MXN/noche. A menudo son opciones 'fuera del radar' que aprovechan paisajes increibles.",
+                "Para experiencias únicas: haciendas henequeneras en Yucatán, eco-lodges en la selva de Chiapas o Veracruz, cabañas en zonas montanosas como la Sierra de Chihuahua o Valle de Bravo. Precios: 1,500-5,000 MXN/noche. A menudo son opciones 'fuera del radar' que aprovechan paisajes increíbles.",
                 "For unique experiences: henequen haciendas in Yucatan, jungle eco-lodges in Chiapas or Veracruz, mountain cabins in Sierra de Chihuahua or Valle de Bravo. Prices: 1,500-5,000 MXN/night. Often 'off-the-radar' options with incredible settings."
               )}
             </p>
@@ -116,27 +116,27 @@ export default function HotelsGuide({ locale }: Props) {
         <div className="not-prose space-y-5 my-6">
           <div className="p-5 bg-arena-50 rounded-xl border border-arena-100">
             <h4 className="font-display font-bold text-arena-900 mb-2">
-              📍 {t3(locale, "Ciudad de Mexico (CDMX)", "Mexico City (CDMX)")}
+              📍 {t3(locale, "Ciudad de México (CDMX)", "Mexico City (CDMX)")}
             </h4>
             <ul className="text-sm text-arena-700 space-y-1.5 leading-relaxed">
-              <li><strong>Roma / Condesa:</strong> {t3(locale, "La zona mas recomendada para turistas. Arbolada, llena de cafes, restaurantes y vida nocturna. Segura caminando de dia y noche. Airbnbs y boutiques desde 1,200 MXN.", "Most recommended tourist area. Tree-lined, full of cafes, restaurants and nightlife. Safe day and night. Airbnbs and boutiques from 1,200 MXN.")}</li>
+              <li><strong>Roma / Condesa:</strong> {t3(locale, "La zona más recomendada para turistas. Arbolada, llena de cafés, restaurantes y vida nocturna. Segura caminando de día y noche. Airbnbs y boutiques desde 1,200 MXN.", "Most recommended tourist area. Tree-lined, full of cafes, restaurants and nightlife. Safe day and night. Airbnbs and boutiques from 1,200 MXN.")}</li>
               <li><strong>Polanco:</strong> {t3(locale, "Zona de lujo. Sede de marcas, restaurantes premiados y hoteles 5 estrellas (St. Regis, Four Seasons, Las Alcobas). Cara pero impecable.", "Luxury area. Home to brands, award-winning restaurants and 5-star hotels (St. Regis, Four Seasons, Las Alcobas). Pricey but flawless.")}</li>
-              <li><strong>{t3(locale, "Centro Historico", "Historic Center")}:</strong> {t3(locale, "Para inmersion cultural. Cerca del Zocalo, palacios, museos. Hoteles historicos como Gran Hotel Ciudad de Mexico. Zona muy turistica de dia, vacia en la noche.", "For cultural immersion. Near Zocalo, palaces, museums. Historic hotels like Gran Hotel. Very touristy by day, empty at night.")}</li>
+              <li><strong>{t3(locale, "Centro Histórico", "Historic Center")}:</strong> {t3(locale, "Para inmersion cultural. Cerca del Zócalo, palacios, museos. Hoteles históricos como Gran Hotel Ciudad de México. Zona muy turística de día, vacía en la noche.", "For cultural immersion. Near Zocalo, palaces, museums. Historic hotels like Gran Hotel. Very touristy by day, empty at night.")}</li>
               <li><strong>Coyoacan:</strong> {t3(locale, "Barrio bohemio con la Casa Azul de Frida Kahlo. Ambiente pueblerino, casas coloniales y plazas. Airbnbs y B&Bs desde 900 MXN.", "Bohemian neighborhood with Frida Kahlo's Blue House. Small-town feel, colonial houses and squares. Airbnbs and B&Bs from 900 MXN.")}</li>
               <li><strong>Santa Fe / Reforma:</strong> {t3(locale, "Zonas de negocios. Ideales si viajas por trabajo.", "Business districts. Good for work trips.")}</li>
-              <li><strong>{t3(locale, "Evita", "Avoid")}:</strong> {t3(locale, "Tepito, Doctores partes de Iztapalapa y Ecatepec sin razon especifica. No son zonas turisticas ni recomendadas para alojamiento.", "Tepito, parts of Doctores, Iztapalapa and Ecatepec without specific reason. Not tourist-friendly lodging areas.")}</li>
+              <li><strong>{t3(locale, "Evita", "Avoid")}:</strong> {t3(locale, "Tepito, Doctores partes de Iztapalapa y Ecatepec sin razón específica. No son zonas turísticas ni recomendadas para alojamiento.", "Tepito, parts of Doctores, Iztapalapa and Ecatepec without specific reason. Not tourist-friendly lodging areas.")}</li>
             </ul>
           </div>
 
           <div className="p-5 bg-arena-50 rounded-xl border border-arena-100">
             <h4 className="font-display font-bold text-arena-900 mb-2">
-              📍 {t3(locale, "Cancun y Riviera Maya", "Cancun and Riviera Maya")}
+              📍 {t3(locale, "Cancún y Riviera Maya", "Cancun and Riviera Maya")}
             </h4>
             <ul className="text-sm text-arena-700 space-y-1.5 leading-relaxed">
-              <li><strong>{t3(locale, "Zona Hotelera Cancun", "Cancun Hotel Zone")}:</strong> {t3(locale, "Franja frente al mar de 22 km con resorts all-inclusive. Km 0-10 mas economico y familiar; km 10-20 mas lujoso. Todos tienen playa privada.", "22 km oceanfront strip with all-inclusive resorts. Km 0-10 cheaper and family; km 10-20 more luxurious. All have private beach.")}</li>
-              <li><strong>{t3(locale, "Centro de Cancun (downtown)", "Downtown Cancun")}:</strong> {t3(locale, "Mucho mas barato (hoteles desde 900 MXN). Al usar autobus local llegas a la playa en 20-30 min. Autentico y bueno para conocer la vida local.", "Much cheaper (hotels from 900 MXN). Local bus reaches beach in 20-30 min. Authentic and good for local life.")}</li>
-              <li><strong>Playa del Carmen:</strong> {t3(locale, "Quinta Avenida es la calle peatonal principal. Boutiques, bares y restaurantes. Hoteles desde 1,200 MXN en el centro, all-inclusive de lujo en Playacar. Ambiente mas joven que Cancun.", "Fifth Avenue is the main pedestrian street. Boutiques, bars, restaurants. Hotels from 1,200 MXN downtown, luxury all-inclusive in Playacar. Younger vibe than Cancun.")}</li>
-              <li><strong>Tulum:</strong> {t3(locale, "Dos zonas muy distintas: el pueblo (economico, 800-2,500 MXN) y la zona costera con hoteles boutique en la jungla (3,500-15,000+ MXN). Ambiente eco-chic, bohemio, instagrameable.", "Two very different areas: the town (affordable, 800-2,500 MXN) and the coastal zone with boutique jungle hotels (3,500-15,000+ MXN). Eco-chic, bohemian, instagrammable vibe.")}</li>
+              <li><strong>{t3(locale, "Zona Hotelera Cancún", "Cancun Hotel Zone")}:</strong> {t3(locale, "Franja frente al mar de 22 km con resorts all-inclusive. Km 0-10 más económico y familiar; km 10-20 más lujoso. Todos tienen playa privada.", "22 km oceanfront strip with all-inclusive resorts. Km 0-10 cheaper and family; km 10-20 more luxurious. All have private beach.")}</li>
+              <li><strong>{t3(locale, "Centro de Cancún (downtown)", "Downtown Cancun")}:</strong> {t3(locale, "Mucho más barato (hoteles desde 900 MXN). Al usar autobús local llegas a la playa en 20-30 min. Auténtico y bueno para conocer la vida local.", "Much cheaper (hotels from 900 MXN). Local bus reaches beach in 20-30 min. Authentic and good for local life.")}</li>
+              <li><strong>Playa del Carmen:</strong> {t3(locale, "Quinta Avenida es la calle peatonal principal. Boutiques, bares y restaurantes. Hoteles desde 1,200 MXN en el centro, all-inclusive de lujo en Playacar. Ambiente más joven que Cancún.", "Fifth Avenue is the main pedestrian street. Boutiques, bars, restaurants. Hotels from 1,200 MXN downtown, luxury all-inclusive in Playacar. Younger vibe than Cancun.")}</li>
+              <li><strong>Tulum:</strong> {t3(locale, "Dos zonas muy distintas: el pueblo (económico, 800-2,500 MXN) y la zona costera con hoteles boutique en la jungla (3,500-15,000+ MXN). Ambiente eco-chic, bohemio, instagrameable.", "Two very different areas: the town (affordable, 800-2,500 MXN) and the coastal zone with boutique jungle hotels (3,500-15,000+ MXN). Eco-chic, bohemian, instagrammable vibe.")}</li>
               <li><strong>{t3(locale, "Islas: Cozumel, Isla Mujeres, Holbox", "Islands: Cozumel, Isla Mujeres, Holbox")}:</strong> {t3(locale, "Ambiente relajado. Holbox sin carros. Hoteles boutique y posadas desde 1,500 MXN.", "Relaxed vibe. Holbox is car-free. Boutique hotels and guesthouses from 1,500 MXN.")}</li>
             </ul>
           </div>
@@ -147,8 +147,8 @@ export default function HotelsGuide({ locale }: Props) {
             </h4>
             <ul className="text-sm text-arena-700 space-y-1.5 leading-relaxed">
               <li><strong>Cabo San Lucas:</strong> {t3(locale, "Marina, vida nocturna, el Arco. Hoteles grandes, muy internacional. Ideal si buscas fiesta y actividad.", "Marina, nightlife, the Arch. Large hotels, very international. Good for party and activity.")}</li>
-              <li><strong>San Jose del Cabo:</strong> {t3(locale, "Mas tranquilo, distrito de arte, gastronomia. Hoteles boutique. A 30 min de la marina.", "Quieter, art district, gastronomy. Boutique hotels. 30 min from the marina.")}</li>
-              <li><strong>{t3(locale, "Corredor Turistico (entre ambos)", "Tourist Corridor (between both)")}:</strong> {t3(locale, "Resorts de lujo frente al mar. Caros pero con las mejores playas (Chileno, Santa Maria).", "Beachfront luxury resorts. Expensive but with the best beaches (Chileno, Santa Maria).")}</li>
+              <li><strong>San Jose del Cabo:</strong> {t3(locale, "Más tranquilo, distrito de arte, gastronomía. Hoteles boutique. A 30 min de la marina.", "Quieter, art district, gastronomy. Boutique hotels. 30 min from the marina.")}</li>
+              <li><strong>{t3(locale, "Corredor Turístico (entre ambos)", "Tourist Corridor (between both)")}:</strong> {t3(locale, "Resorts de lujo frente al mar. Caros pero con las mejores playas (Chileno, Santa Maria).", "Beachfront luxury resorts. Expensive but with the best beaches (Chileno, Santa Maria).")}</li>
             </ul>
           </div>
 
@@ -157,9 +157,9 @@ export default function HotelsGuide({ locale }: Props) {
               📍 Oaxaca
             </h4>
             <ul className="text-sm text-arena-700 space-y-1.5 leading-relaxed">
-              <li><strong>{t3(locale, "Centro Historico", "Historic Center")}:</strong> {t3(locale, "Todo a pie. Boutiques en casonas virreinales. Precios: 1,500-4,000 MXN. Mejor zona para visitantes.", "All walkable. Boutiques in colonial mansions. Prices: 1,500-4,000 MXN. Best area for visitors.")}</li>
-              <li><strong>Jalatlaco:</strong> {t3(locale, "Barrio artistico emergente, calles de colores, boutiques encantadores. A 10 min a pie del Zocalo.", "Emerging artistic neighborhood, colorful streets, charming boutiques. 10 min walk from Zocalo.")}</li>
-              <li><strong>Xoxocotlan:</strong> {t3(locale, "Afueras, mas barato, ideal para rentar auto. Solo recomendado con transporte propio.", "Outskirts, cheaper, ideal if renting a car. Only if you have transport.")}</li>
+              <li><strong>{t3(locale, "Centro Histórico", "Historic Center")}:</strong> {t3(locale, "Todo a pie. Boutiques en casonas virreinales. Precios: 1,500-4,000 MXN. Mejor zona para visitantes.", "All walkable. Boutiques in colonial mansions. Prices: 1,500-4,000 MXN. Best area for visitors.")}</li>
+              <li><strong>Jalatlaco:</strong> {t3(locale, "Barrio artístico emergente, calles de colores, boutiques encantadores. A 10 min a pie del Zócalo.", "Emerging artistic neighborhood, colorful streets, charming boutiques. 10 min walk from Zocalo.")}</li>
+              <li><strong>Xoxocotlan:</strong> {t3(locale, "Afueras, más barato, ideal para rentar auto. Solo recomendado con transporte propio.", "Outskirts, cheaper, ideal if renting a car. Only if you have transport.")}</li>
             </ul>
           </div>
 
@@ -168,8 +168,8 @@ export default function HotelsGuide({ locale }: Props) {
               📍 Puerto Vallarta
             </h4>
             <ul className="text-sm text-arena-700 space-y-1.5 leading-relaxed">
-              <li><strong>{t3(locale, "Zona Romantica (Old Town)", "Zona Romantica (Old Town)")}:</strong> {t3(locale, "El corazon del Vallarta tradicional. Boutiques, bares LGBTQ+ friendly, playa de los Muertos. Hoteles desde 1,500 MXN.", "Heart of traditional Vallarta. Boutiques, LGBTQ+ friendly bars, Los Muertos Beach. Hotels from 1,500 MXN.")}</li>
-              <li><strong>Marina Vallarta:</strong> {t3(locale, "Resorts y condos frente al mar. Cerca del aeropuerto. Mas corporate.", "Beachfront resorts and condos. Near airport. More corporate.")}</li>
+              <li><strong>{t3(locale, "Zona Romántica (Old Town)", "Zona Romantica (Old Town)")}:</strong> {t3(locale, "El corazón del Vallarta tradicional. Boutiques, bares LGBTQ+ friendly, playa de los Muertos. Hoteles desde 1,500 MXN.", "Heart of traditional Vallarta. Boutiques, LGBTQ+ friendly bars, Los Muertos Beach. Hotels from 1,500 MXN.")}</li>
+              <li><strong>Marina Vallarta:</strong> {t3(locale, "Resorts y condos frente al mar. Cerca del aeropuerto. Más corporate.", "Beachfront resorts and condos. Near airport. More corporate.")}</li>
               <li><strong>{t3(locale, "Riviera Nayarit (Sayulita, Punta Mita)", "Riviera Nayarit (Sayulita, Punta Mita)")}:</strong> {t3(locale, "A 30-60 min al norte. Sayulita es bohemio, Punta Mita es ultra-lujo.", "30-60 min north. Sayulita is bohemian, Punta Mita is ultra-luxury.")}</li>
             </ul>
           </div>
@@ -185,7 +185,7 @@ export default function HotelsGuide({ locale }: Props) {
         </h3>
         <p className="text-arena-700 leading-relaxed mb-4">
           {t3(locale,
-            "Los precios de hoteles en Mexico pueden triplicarse en temporada alta. Conocer el calendario es tu principal herramienta para ahorrar:",
+            "Los precios de hoteles en México pueden triplicarse en temporada alta. Conocer el calendario es tu principal herramienta para ahorrar:",
             "Hotel prices in Mexico can triple in peak season. Knowing the calendar is your main money-saving tool:"
           )}
         </p>
@@ -193,7 +193,7 @@ export default function HotelsGuide({ locale }: Props) {
           <li>
             <strong>{t3(locale, "Muy alta (caro):", "Very high (expensive):")}</strong>{" "}
             {t3(locale,
-              "20 diciembre - 6 enero, Semana Santa (10 dias antes de Pascua), 15 julio - 15 agosto. Reservar con 3-6 meses de anticipacion.",
+              "20 diciembre - 6 enero, Semana Santa (10 días antes de Pascua), 15 julio - 15 agosto. Reservar con 3-6 meses de anticipación.",
               "Dec 20 - Jan 6, Holy Week (10 days before Easter), Jul 15 - Aug 15. Book 3-6 months ahead."
             )}
           </li>
@@ -212,9 +212,9 @@ export default function HotelsGuide({ locale }: Props) {
             )}
           </li>
           <li>
-            <strong>{t3(locale, "Baja (mas barato):", "Low (cheapest):")}</strong>{" "}
+            <strong>{t3(locale, "Baja (más barato):", "Low (cheapest):")}</strong>{" "}
             {t3(locale,
-              "Septiembre, primera mitad de diciembre. En la costa caribena hay riesgo de huracanes de agosto a octubre; tarifas hasta 50% menores. En ciudades del interior no afecta.",
+              "Septiembre, primera mitad de diciembre. En la costa caribeña hay riesgo de huracanes de agosto a octubre; tarifas hasta 50% menores. En ciudades del interior no afecta.",
               "September, first half of December. On the Caribbean coast there's hurricane risk August-October; rates up to 50% lower. Interior cities unaffected."
             )}
           </li>
@@ -224,7 +224,7 @@ export default function HotelsGuide({ locale }: Props) {
       <section className="mb-10">
         <h3 className="font-display text-2xl font-bold text-arena-900 mb-4">
           {t3(locale,
-            "Como encontrar el mejor precio",
+            "Cómo encontrar el mejor precio",
             "How to find the best price"
           )}
         </h3>
@@ -246,28 +246,28 @@ export default function HotelsGuide({ locale }: Props) {
           <li>
             <strong>{t3(locale, "Reserva flexible cuando sea posible:", "Book flexibly when possible:")}</strong>{" "}
             {t3(locale,
-              "Las tarifas 'no reembolsables' suelen ser 15-25% mas baratas, pero si algo cambia pierdes todo. Para viajes a mas de 2 meses, elige tarifa flexible; para viajes de menos de 2 semanas puedes arriesgar con no reembolsable.",
+              "Las tarifas 'no reembolsables' suelen ser 15-25% más baratas, pero si algo cambia pierdes todo. Para viajes a más de 2 meses, elige tarifa flexible; para viajes de menos de 2 semanas puedes arriesgar con no reembolsable.",
               "'Non-refundable' rates are usually 15-25% cheaper, but if anything changes you lose everything. For trips 2+ months out, pick flexible; for trips under 2 weeks you can risk non-refundable."
             )}
           </li>
           <li>
-            <strong>{t3(locale, "Evita viernes y sabados en playa:", "Avoid Friday and Saturday on the beach:")}</strong>{" "}
+            <strong>{t3(locale, "Evita viernes y sábados en playa:", "Avoid Friday and Saturday on the beach:")}</strong>{" "}
             {t3(locale,
-              "En destinos de fin de semana, las tarifas de jueves a sabado son 30-50% mas altas. Entra un domingo y sal un jueves.",
+              "En destinos de fin de semana, las tarifas de jueves a sábado son 30-50% más altas. Entra un domingo y sal un jueves.",
               "In weekend destinations, Thursday-Saturday rates are 30-50% higher. Check in on a Sunday and out on a Thursday."
             )}
           </li>
           <li>
             <strong>{t3(locale, "Programa de lealtad si viajas seguido:", "Loyalty programs if you travel often:")}</strong>{" "}
             {t3(locale,
-              "Marriott Bonvoy, Hilton Honors y IHG Rewards tienen buena presencia en Mexico. Hyatt domina los all-inclusive de lujo con su programa World of Hyatt.",
+              "Marriott Bonvoy, Hilton Honors y IHG Rewards tienen buena presencia en México. Hyatt domina los all-inclusive de lujo con su programa World of Hyatt.",
               "Marriott Bonvoy, Hilton Honors and IHG Rewards have good Mexico presence. Hyatt dominates luxury all-inclusive with World of Hyatt."
             )}
           </li>
           <li>
             <strong>{t3(locale, "Tarjetas de viaje con puntos:", "Travel credit cards:")}</strong>{" "}
             {t3(locale,
-              "En Mexico, las tarjetas Amex Platinum, Santander Aeromexico, y Banamex Marriott dan beneficios en hoteles como early check-in, desayuno incluido y upgrades.",
+              "En México, las tarjetas Amex Platinum, Santander Aeroméxico, y Banamex Marriott dan beneficios en hoteles como early check-in, desayuno incluido y upgrades.",
               "In Mexico, Amex Platinum, Santander Aeromexico and Banamex Marriott cards offer hotel perks like early check-in, breakfast and upgrades."
             )}
           </li>
@@ -283,14 +283,14 @@ export default function HotelsGuide({ locale }: Props) {
         </h3>
         <p className="text-arena-700 leading-relaxed mb-3">
           {t3(locale,
-            "Los resorts all-inclusive son dominantes en el Caribe Mexicano, pero no siempre son la mejor opcion. Cuando si conviene:",
+            "Los resorts all-inclusive son dominantes en el Caribe Mexicano, pero no siempre son la mejor opción. Cuándo sí conviene:",
             "All-inclusive resorts dominate the Mexican Caribbean, but aren't always the best choice. When they're worth it:"
           )}
         </p>
         <ul className="space-y-2 text-arena-700 mb-4">
           <li>
             {t3(locale,
-              "Vas con niños (bebes gratis hasta 2 anos en muchos, ninos 4-12 con gran descuento).",
+              "Vas con niños (bebes gratis hasta 2 años en muchos, niños 4-12 con gran descuento).",
               "Traveling with kids (babies free up to 2 years in many, kids 4-12 deeply discounted)."
             )}
           </li>
@@ -302,14 +302,14 @@ export default function HotelsGuide({ locale }: Props) {
           </li>
           <li>
             {t3(locale,
-              "Bebes bastante alcohol; 3+ bebidas al dia justifican el costo del paquete.",
+              "Bebes bastante alcohol; 3+ bebidas al día justifican el costo del paquete.",
               "Drink a fair amount; 3+ drinks/day justifies the package cost."
             )}
           </li>
         </ul>
         <p className="text-arena-700 leading-relaxed">
           {t3(locale,
-            "Cuando NO conviene: si planeas explorar cenotes, ruinas, pueblos vecinos, o probar la gastronomia local. En ese caso, un hotel estandar o Airbnb en Playa del Carmen o Tulum te sale mas barato y mas autentico. Comer en restaurantes locales en Riviera Maya tambien es una experiencia diferente al buffet del resort.",
+            "Cuándo NO conviene: si planeas explorar cenotes, ruinas, pueblos vecinos, o probar la gastronomía local. En ese caso, un hotel estándar o Airbnb en Playa del Carmen o Tulum te sale más barato y más auténtico. Comer en restaurantes locales en Riviera Maya también es una experiencia diferente al buffet del resort.",
             "When NOT worth it: if you plan to explore cenotes, ruins, neighboring towns, or try local food. A standard hotel or Airbnb in Playa del Carmen or Tulum is cheaper and more authentic. Local restaurants in the Riviera Maya are a different experience than the resort buffet."
           )}
         </p>
@@ -324,7 +324,7 @@ export default function HotelsGuide({ locale }: Props) {
         </h3>
         <p className="text-arena-700 leading-relaxed mb-3">
           {t3(locale,
-            "Verifica siempre si el precio mostrado incluye impuestos. En Mexico los impuestos son considerables:",
+            "Verifica siempre si el precio mostrado incluye impuestos. En México los impuestos son considerables:",
             "Always check if the price shown includes taxes. Mexican taxes are substantial:"
           )}
         </p>
@@ -339,7 +339,7 @@ export default function HotelsGuide({ locale }: Props) {
           <li>
             <strong>ISH 3%:</strong>{" "}
             {t3(locale,
-              "Impuesto Sobre Hospedaje, varia por estado. Algunos estados tambien cobran Contribucion Estatal de Ecologia.",
+              "Impuesto Sobre Hospedaje, varía por estado. Algunos estados también cobran Contribucion Estatal de Ecologia.",
               "Lodging tax, varies by state. Some states also charge State Ecology Contribution."
             )}
           </li>
@@ -353,7 +353,7 @@ export default function HotelsGuide({ locale }: Props) {
           <li>
             <strong>{t3(locale, "Resort fee (en cadenas americanas):", "Resort fee (American chains):")}</strong>{" "}
             {t3(locale,
-              "Algunos resorts cobran 20-40 USD/dia por 'resort fee' que cubre WiFi, gym, servicio de playa. Verifica antes de reservar.",
+              "Algunos resorts cobran 20-40 USD/día por 'resort fee' que cubre WiFi, gym, servicio de playa. Verifica antes de reservar.",
               "Some resorts charge US$20-40/day 'resort fee' covering WiFi, gym, beach service. Check before booking."
             )}
           </li>

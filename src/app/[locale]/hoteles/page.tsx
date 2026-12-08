@@ -13,7 +13,7 @@ export async function generateMetadata({ params: { locale } }: { params: { local
     ? "Hoteles baratos en México 2026 | Booking y más"
     : "Cheap hotels in Mexico 2026 | Booking & more";
   const description = locale === "es"
-    ? "Compara precios de hoteles en Cancun, CDMX, Playa del Carmen, Puerto Vallarta, Los Cabos y mas destinos en Mexico."
+    ? "Compara precios de hoteles en Cancún, CDMX, Playa del Carmen, Puerto Vallarta, Los Cabos y más destinos en México."
     : "Compare hotel prices in Cancun, Mexico City, Playa del Carmen, Puerto Vallarta, Los Cabos and more destinations in Mexico.";
   return {
     title,
@@ -129,7 +129,7 @@ export default async function HotelesPage({ params: { locale } }: { params: { lo
       <div className="relative py-16 md:py-20 overflow-hidden">
         <Image
           src={PAGE_HERO_IMAGES.hotels}
-          alt={locale === "es" ? "Hoteles baratos en Mexico" : "Cheap hotels in Mexico"}
+          alt={locale === "es" ? "Hoteles baratos en México" : "Cheap hotels in Mexico"}
           fill
           className="object-cover"
           priority
@@ -146,12 +146,12 @@ export default async function HotelesPage({ params: { locale } }: { params: { lo
             </div>
             <h1 className="font-display text-3xl md:text-5xl font-bold text-white mb-3 drop-shadow-lg">
               {locale === "es"
-                ? "Hoteles baratos en Mexico"
+                ? "Hoteles baratos en México"
                 : "Cheap hotels in Mexico"}
             </h1>
             <p className="text-white/90 text-lg max-w-2xl mx-auto drop-shadow">
               {locale === "es"
-                ? "Compara precios de Booking.com, Expedia, Hotels.com y mas sitios para encontrar la mejor oferta"
+                ? "Compara precios de Booking.com, Expedia, Hotels.com y más sitios para encontrar la mejor oferta"
                 : "Compare prices from Booking.com, Expedia, Hotels.com and more sites to find the best deal"}
             </p>
           </div>
@@ -180,7 +180,7 @@ export default async function HotelesPage({ params: { locale } }: { params: { lo
           {/* How it works */}
           <div className="mt-12 bg-white rounded-2xl shadow-lg border border-arena-100 p-6 md:p-8">
             <h2 className="font-display text-2xl font-bold text-arena-900 mb-6 text-center">
-              {locale === "es" ? "Como funciona?" : "How does it work?"}
+              {locale === "es" ? "¿Cómo funciona?" : "How does it work?"}
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="text-center">
@@ -192,7 +192,7 @@ export default async function HotelesPage({ params: { locale } }: { params: { lo
                 </h3>
                 <p className="text-sm text-arena-500">
                   {locale === "es"
-                    ? "Selecciona la ciudad y fechas. Comparamos mas de 2 millones de hoteles."
+                    ? "Selecciona la ciudad y fechas. Comparamos más de 2 millones de hoteles."
                     : "Select city and dates. We compare over 2 million hotels."}
                 </p>
               </div>
@@ -205,7 +205,7 @@ export default async function HotelesPage({ params: { locale } }: { params: { lo
                 </h3>
                 <p className="text-sm text-arena-500">
                   {locale === "es"
-                    ? "Ve el mismo hotel en Booking, Expedia y mas sitios. El precio puede variar hasta 40%."
+                    ? "Ve el mismo hotel en Booking, Expedia y más sitios. El precio puede variar hasta 40%."
                     : "See the same hotel on Booking, Expedia and more. Price can vary up to 40%."}
                 </p>
               </div>

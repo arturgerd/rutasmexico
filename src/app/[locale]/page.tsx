@@ -1,8 +1,9 @@
 import { setRequestLocale } from "next-intl/server";
 import { getAllDestinations } from "@/lib/data/destinations";
 import { getAllAirports } from "@/lib/data/airports";
-import { getRecentBlogPosts } from "@/lib/data/blog";
+import { getRecentBlogPosts, getAllBlogSummaries } from "@/lib/data/blog";
 import HeroSection from "@/components/home/HeroSection";
+import HomeSearchSection from "@/components/home/HomeSearchSection";
 import MundialBanner from "@/components/home/MundialBanner";
 import FutbolBanner from "@/components/home/FutbolBanner";
 import FeaturedDestinations from "@/components/home/FeaturedDestinations";
@@ -13,7 +14,7 @@ import RecentBlogPosts from "@/components/home/RecentBlogPosts";
 import HubLinks from "@/components/home/HubLinks";
 import WhyMexicoSection from "@/components/editorial/WhyMexicoSection";
 import AffiliateDisclosure from "@/components/editorial/AffiliateDisclosure";
-import { seoAlternates, seoOpenGraph } from "@/lib/utils";
+import { seoAlternates, seoOpenGraph, localize } from "@/lib/utils";
 
 // Hourly ISR — the home composes data from destinations.json + airports + recent blog
 // posts. None of that changes minute-to-minute, but stamping a revalidate window means
@@ -44,21 +45,28 @@ export async function generateMetadata({ params: { locale } }: { params: { local
 
 export default async function HomePage({ params: { locale } }: { params: { locale: string } }) {
   setRequestLocale(locale);
-  const [destinations, airports, recentPosts] = await Promise.all([
+  const [destinations, airports, recentPosts, allPosts] = await Promise.all([
     getAllDestinations(),
     getAllAirports(),
     getRecentBlogPosts(3),
+    getAllBlogSummaries(),
   ]);
 
   return (
     <>
-      <HeroSection airports={airports} />
-      <AffiliateDisclosure locale={locale} />
+      <HeroSection
+        destinations={destinations.slice(0, 8).map((d) => ({ slug: d.slug, name: localize(d.name, locale) }))}
+        destinationCount={destinations.length}
+        guideCount={allPosts.length}
+      />
       <FutbolBanner locale={locale} />
       <MundialBanner locale={locale} />
       <WhyMexicoSection locale={locale} />
       <RecentBlogPosts posts={recentPosts} />
       <FeaturedDestinations destinations={destinations.slice(0, 6)} />
+      {/* El buscador y el aviso de afiliados, juntos, después del contenido propio. */}
+      <HomeSearchSection airports={airports} locale={locale} />
+      <AffiliateDisclosure locale={locale} />
       <MapSection destinations={destinations} />
       <AirlineComparisonSection />
       <HubLinks locale={locale} />

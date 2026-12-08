@@ -131,7 +131,7 @@ export default function RoutesGuide({ locale }: Props) {
       <section className="mb-10">
         <h3 className="font-display text-2xl font-bold text-arena-900 mb-4">
           {t3(locale,
-            "Cuando conviene rentar auto",
+            "Cuándo conviene rentar auto",
             "When a rental car wins"
           )}
         </h3>
@@ -173,7 +173,7 @@ export default function RoutesGuide({ locale }: Props) {
         </ul>
         <p className="text-arena-700 leading-relaxed mb-3">
           {t3(locale,
-            "Cuando NO rentes auto:",
+            "Cuándo NO rentar auto:",
             "When NOT to rent a car:"
           )}
         </p>

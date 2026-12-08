@@ -25,6 +25,29 @@ export const DESTINATION_IMAGES: Record<string, DestinationImage> = {
     alt: { es: "Orilla de playa en Isla Mujeres", en: "Beach shore on Isla Mujeres" },
     credit: "Unsplash",
   },
+  // Estos cuatro caían a la foto de respaldo (Chichén Itzá) en el encabezado y en
+  // las tarjetas. Fotos revisadas a mano el 7/12/2026; Valladolid y Riviera Nayarit
+  // sustituyen a las de destinations.json, que eran un fiordo noruego y Miami Beach.
+  bacalar: {
+    url: "https://images.unsplash.com/photo-1670786445514-7146f3d62e60?w=800&h=500&fit=crop&q=80",
+    alt: { es: "Cabañas con techo de palma a la orilla de la laguna de Bacalar", en: "Palm-roofed cabins on the shore of Bacalar lagoon" },
+    credit: "Unsplash",
+  },
+  valladolid: {
+    url: "https://images.unsplash.com/photo-1728029458392-995a0b16e2c4?w=800&h=500&fit=crop&q=80",
+    alt: { es: "Torres de la iglesia de San Servacio, Valladolid, Yucatán", en: "Towers of the San Servacio church, Valladolid, Yucatán" },
+    credit: "Unsplash",
+  },
+  "riviera-nayarit": {
+    url: "https://images.unsplash.com/photo-1772065606871-46b604e87416?w=800&h=500&fit=crop&q=80",
+    alt: { es: "Playa con palmeras en Punta Mita, Riviera Nayarit", en: "Palm-lined beach in Punta Mita, Riviera Nayarit" },
+    credit: "Unsplash",
+  },
+  mazatlan: {
+    url: "https://images.unsplash.com/photo-1512813195386-6cf811ad3542?w=800&h=500&fit=crop&q=80",
+    alt: { es: "Papel picado sobre fachadas coloniales", en: "Papel picado banners over colonial facades" },
+    credit: "Unsplash",
+  },
   oaxaca: {
     url: "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800&h=500&fit=crop&q=80",
     alt: { es: "Centro histórico de Oaxaca", en: "Historic center of Oaxaca" },
@@ -136,7 +159,7 @@ export const POPULAR_DESTINATION_IMAGES: Record<string, string> = {
   campeche: "https://images.unsplash.com/photo-1553708881-112abc53fe54?w=400&h=300&fit=crop&q=75",
   tampico: "https://images.unsplash.com/photo-1562095241-8c6714fd4178?w=400&h=300&fit=crop&q=75",
   veracruz: "https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=400&h=300&fit=crop&q=75",
-  "riviera-nayarit": "https://images.unsplash.com/photo-1533106497176-45ae19e68ba2?w=400&h=300&fit=crop&q=75",
+  "riviera-nayarit": "https://images.unsplash.com/photo-1772065606871-46b604e87416?w=400&h=300&fit=crop&q=75",
   // CIUDADES
   cdmx: "https://images.unsplash.com/photo-1585464231875-d9ef1f5ad396?w=400&h=300&fit=crop&q=75",
   guadalajara: "https://images.unsplash.com/photo-1566438480900-0609be27a4be?w=400&h=300&fit=crop&q=75",
@@ -258,7 +281,7 @@ export const DESTINATION_CAROUSEL_IMAGES: Record<string, string[]> = {
     "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=500&h=350&fit=crop&q=75",
   ],
   "riviera-nayarit": [
-    "https://images.unsplash.com/photo-1533106497176-45ae19e68ba2?w=800&h=500&fit=crop&q=80",
+    "https://images.unsplash.com/photo-1772065606871-46b604e87416?w=800&h=500&fit=crop&q=80",
     "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800&h=500&fit=crop&q=80",
     "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&h=500&fit=crop&q=80",
     "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=800&h=500&fit=crop&q=80",
