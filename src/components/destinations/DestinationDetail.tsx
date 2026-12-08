@@ -37,8 +37,8 @@ export default function DestinationDetail({ destination, routes, terminals, loca
   const hasGallery = galleryImages.length > 1;
 
   const tabs = [
-    { id: "highlights" as const, label: locale === "es" ? "Que ver y hacer" : "What to see & do", icon: "🏛️" },
-    { id: "transport" as const, label: locale === "es" ? "Como moverse" : "Getting around", icon: "🚌" },
+    { id: "highlights" as const, label: locale === "es" ? "Qué ver y hacer" : "What to see & do", icon: "🏛️" },
+    { id: "transport" as const, label: locale === "es" ? "Cómo moverse" : "Getting around", icon: "🚌" },
     { id: "safety" as const, label: locale === "es" ? "Seguridad" : "Safety", icon: "🛡️" },
     { id: "food" as const, label: locale === "es" ? "Comida local" : "Local food", icon: "🍽️" },
   ];
@@ -55,8 +55,10 @@ export default function DestinationDetail({ destination, routes, terminals, loca
           priority
           quality={85}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/20" />
-        <div className="container-custom relative z-10 pb-10 pt-20 md:pb-16">
+        {/* Degradado solo abajo: la foto es lo más llamativo de la página y antes
+            quedaba tapada por un velo oscuro y un párrafo de 15 líneas en celular. */}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
+        <div className="container-custom relative z-10 pb-10 pt-40 md:pb-16 md:pt-48">
           <Link href={`/${locale}/destinos`} className="text-white/70 hover:text-white text-sm mb-4 inline-flex items-center gap-1 transition-colors">
             <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -67,21 +69,37 @@ export default function DestinationDetail({ destination, routes, terminals, loca
             {localize(destination.name, locale)}
           </h1>
           <p className="text-white/90 text-lg max-w-2xl drop-shadow">
-            {localize(destination.longDescription, locale)}
+            {localize(destination.description, locale)}
           </p>
           <div className="flex flex-wrap gap-3 mt-6">
             <div className="bg-white/20 backdrop-blur-md rounded-xl px-4 py-2 text-white text-sm border border-white/10">
               📍 {localize(destination.state, locale)}
             </div>
             <div className="bg-white/20 backdrop-blur-md rounded-xl px-4 py-2 text-white text-sm border border-white/10">
-              💰 {formatCurrency(destination.averageDailyBudget.min)}-{formatCurrency(destination.averageDailyBudget.max)}/{locale === "es" ? "dia" : "day"}
-            </div>
-            <div className="bg-white/20 backdrop-blur-md rounded-xl px-4 py-2 text-white text-sm border border-white/10">
-              🌤️ {localize(destination.bestTimeToVisit, locale)}
+              💰 {formatCurrency(destination.averageDailyBudget.min)}-{formatCurrency(destination.averageDailyBudget.max)}/{locale === "es" ? "día" : "day"}
             </div>
           </div>
         </div>
       </div>
+
+      {/* La descripción larga y la mejor época salen del encabezado y viven aquí,
+          completas: el contenido no se pierde, solo deja de tapar la foto. */}
+      <section className="container-custom pt-10">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div className="lg:col-span-2">
+            <h2 className="font-display text-2xl font-bold text-arena-900 mb-3">
+              {locale === "es" ? "Sobre " : "About "}{localize(destination.name, locale)}
+            </h2>
+            <p className="text-arena-700 leading-relaxed">{localize(destination.longDescription, locale)}</p>
+          </div>
+          <aside className="bg-white rounded-2xl p-5 shadow-sm border border-arena-100 self-start">
+            <h2 className="font-display text-lg font-bold text-arena-900 mb-2">
+              {locale === "es" ? "Cuándo ir" : "When to go"}
+            </h2>
+            <p className="text-arena-700 text-sm leading-relaxed">{localize(destination.bestTimeToVisit, locale)}</p>
+          </aside>
+        </div>
+      </section>
 
       <div className="container-custom py-12">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -108,7 +126,7 @@ export default function DestinationDetail({ destination, routes, terminals, loca
               {activeTab === "highlights" && (
                 <div>
                   <h2 className="font-display text-2xl font-bold text-arena-900 mb-4">
-                    {locale === "es" ? "Que ver y hacer" : "What to see & do"}
+                    {locale === "es" ? "Qué ver y hacer" : "What to see & do"}
                   </h2>
                   <ul className="space-y-3">
                     {destination.highlights.map((h, i) => (
@@ -124,7 +142,7 @@ export default function DestinationDetail({ destination, routes, terminals, loca
               {activeTab === "transport" && (
                 <div>
                   <h2 className="font-display text-2xl font-bold text-arena-900 mb-4">
-                    {locale === "es" ? "Como moverse" : "Getting around"}
+                    {locale === "es" ? "Cómo moverse" : "Getting around"}
                   </h2>
                   <p className="text-arena-700 leading-relaxed">{localize(destination.gettingAround, locale)}</p>
 
@@ -338,7 +356,7 @@ export default function DestinationDetail({ destination, routes, terminals, loca
             {/* Map */}
             <div className="bg-white rounded-2xl p-4 shadow-sm">
               <h3 className="font-display font-bold text-arena-900 mb-3">
-                {locale === "es" ? "Ubicacion" : "Location"}
+                {locale === "es" ? "Ubicación" : "Location"}
               </h3>
               <LocationPin
                 lat={destination.coordinates.lat}
@@ -407,7 +425,7 @@ export default function DestinationDetail({ destination, routes, terminals, loca
             {routes.length > 0 && (
               <div className="bg-white rounded-2xl p-4 shadow-sm">
                 <h3 className="font-display font-bold text-arena-900 mb-3">
-                  {locale === "es" ? "Como llegar" : "How to get here"}
+                  {locale === "es" ? "Cómo llegar" : "How to get here"}
                 </h3>
                 <div className="space-y-2">
                   {routes.map((route) => {

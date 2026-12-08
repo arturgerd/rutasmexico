@@ -37,7 +37,7 @@ export default async function DestinosPage({ params: { locale } }: { params: { l
       <div className="relative py-16 md:py-20 overflow-hidden">
         <Image
           src={PAGE_HERO_IMAGES.destinations}
-          alt={locale === "es" ? "Destinos en Mexico" : "Destinations in Mexico"}
+          alt={locale === "es" ? "Destinos en México" : "Destinations in Mexico"}
           fill
           className="object-cover"
           priority

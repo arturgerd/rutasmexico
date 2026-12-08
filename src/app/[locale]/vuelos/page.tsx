@@ -15,7 +15,7 @@ export async function generateMetadata({ params: { locale } }: { params: { local
     ? "Vuelos baratos en México 2026 | Volaris y más"
     : "Cheap flights to Mexico 2026 | Volaris, Viva & more";
   const description = locale === "es"
-    ? "Compara precios de vuelos de todas las aerolineas mexicanas: Volaris, VivaAerobus, Aeromexico, TAR y mas. Encuentra el vuelo mas barato."
+    ? "Compara precios de vuelos de todas las aerolíneas mexicanas: Volaris, VivaAerobus, Aeroméxico, TAR y más. Encuentra el vuelo más barato."
     : "Compare flight prices from all Mexican airlines: Volaris, VivaAerobus, Aeromexico, TAR and more. Find the cheapest flight.";
   return {
     title,
@@ -138,7 +138,7 @@ export default async function VuelosPage({ params: { locale } }: { params: { loc
       <div className="relative py-16 md:py-20 overflow-hidden">
         <Image
           src={PAGE_HERO_IMAGES.flights}
-          alt={locale === "es" ? "Vuelos baratos en Mexico" : "Cheap flights in Mexico"}
+          alt={locale === "es" ? "Vuelos baratos en México" : "Cheap flights in Mexico"}
           fill
           className="object-cover"
           priority
@@ -150,17 +150,17 @@ export default async function VuelosPage({ params: { locale } }: { params: { loc
             <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm rounded-full px-4 py-2 mb-4 border border-white/20">
               <span>✈️</span>
               <span className="text-white text-sm font-medium">
-                {locale === "es" ? "Compara 700+ aerolineas" : "Compare 700+ airlines"}
+                {locale === "es" ? "Compara 700+ aerolíneas" : "Compare 700+ airlines"}
               </span>
             </div>
             <h1 className="font-display text-3xl md:text-5xl font-bold text-white mb-3 drop-shadow-lg">
               {locale === "es"
-                ? "Vuelos baratos en Mexico"
+                ? "Vuelos baratos en México"
                 : "Cheap flights in Mexico"}
             </h1>
             <p className="text-white/90 text-lg max-w-2xl mx-auto drop-shadow">
               {locale === "es"
-                ? "Compara precios en tiempo real de Volaris, VivaAerobus, Aeromexico y todas las aerolineas"
+                ? "Compara precios en tiempo real de Volaris, VivaAerobus, Aeroméxico y todas las aerolíneas"
                 : "Compare real-time prices from Volaris, VivaAerobus, Aeromexico and all airlines"}
             </p>
           </div>
@@ -194,7 +194,7 @@ export default async function VuelosPage({ params: { locale } }: { params: { loc
           {/* How it works */}
           <div className="mt-12 bg-white rounded-2xl shadow-lg border border-arena-100 p-6 md:p-8">
             <h2 className="font-display text-2xl font-bold text-arena-900 mb-6 text-center">
-              {locale === "es" ? "Como funciona?" : "How does it work?"}
+              {locale === "es" ? "¿Cómo funciona?" : "How does it work?"}
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="text-center">
@@ -206,7 +206,7 @@ export default async function VuelosPage({ params: { locale } }: { params: { loc
                 </h3>
                 <p className="text-sm text-arena-500">
                   {locale === "es"
-                    ? "Elige origen, destino y fechas. Nuestro buscador compara mas de 700 aerolineas."
+                    ? "Elige origen, destino y fechas. Nuestro buscador compara más de 700 aerolíneas."
                     : "Choose origin, destination and dates. Our search compares over 700 airlines."}
                 </p>
               </div>
@@ -219,7 +219,7 @@ export default async function VuelosPage({ params: { locale } }: { params: { loc
                 </h3>
                 <p className="text-sm text-arena-500">
                   {locale === "es"
-                    ? "Ve precios de Volaris, VivaAerobus, Aeromexico, TAR y todas las aerolineas lado a lado."
+                    ? "Ve precios de Volaris, VivaAerobus, Aeroméxico, TAR y todas las aerolíneas lado a lado."
                     : "See prices from Volaris, VivaAerobus, Aeromexico, TAR and all airlines side by side."}
                 </p>
               </div>
@@ -232,7 +232,7 @@ export default async function VuelosPage({ params: { locale } }: { params: { loc
                 </h3>
                 <p className="text-sm text-arena-500">
                   {locale === "es"
-                    ? "Elige el vuelo mas barato y reserva directamente con la aerolinea. Sin comisiones extra."
+                    ? "Elige el vuelo más barato y reserva directamente con la aerolínea. Sin comisiones extra."
                     : "Pick the cheapest flight and book directly with the airline. No extra fees."}
                 </p>
               </div>

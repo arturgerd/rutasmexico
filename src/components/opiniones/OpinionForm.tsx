@@ -83,7 +83,7 @@ export default function OpinionForm({ locale, temaPorDefecto }: Props) {
             required
             maxLength={60}
             className={inputClass}
-            placeholder={isEs ? "Como quieres aparecer" : "How you want to appear"}
+            placeholder={isEs ? "Cómo quieres aparecer" : "How you want to appear"}
           />
         </div>
         <div>

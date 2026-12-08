@@ -177,7 +177,7 @@ export default function BusSearchEmbed() {
           </h2>
           <p className="text-white/80 text-sm mt-1">
             {locale === "es"
-              ? "ADO • ETN • Estrella Blanca • Chihuahuenses • Primera Plus • OCC • Futura • Tufesa • +20 lineas"
+              ? "ADO • ETN • Estrella Blanca • Chihuahuenses • Primera Plus • OCC • Futura • Tufesa • +20 líneas"
               : "ADO • ETN • Estrella Blanca • Chihuahuenses • Primera Plus • OCC • Futura • Tufesa • 20+ lines"}
           </p>
         </div>

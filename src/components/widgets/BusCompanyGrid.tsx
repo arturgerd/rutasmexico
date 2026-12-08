@@ -22,7 +22,7 @@ export default function BusCompanyGrid({ compact = false }: BusCompanyGridProps)
     return (
       <div className="space-y-3">
         <h3 className="font-display font-bold text-arena-900 text-sm">
-          {locale === "es" ? "Lineas de autobus que comparamos:" : "Bus lines we compare:"}
+          {locale === "es" ? "Líneas de autobús que comparamos:" : "Bus lines we compare:"}
         </h3>
         <div className="flex flex-wrap gap-2">
           {MEXICAN_BUS_COMPANIES.map((company) => (
@@ -52,12 +52,12 @@ export default function BusCompanyGrid({ compact = false }: BusCompanyGridProps)
       companies: MEXICAN_BUS_COMPANIES.filter(c => ["estrella-blanca", "chihuahuenses", "futura", "transportes-del-norte", "elite"].includes(c.id)),
     },
     {
-      title: { es: "ETN / Primera Plus (Centro y Bajio)", en: "ETN / Primera Plus (Central & Bajio)" },
+      title: { es: "ETN / Primera Plus (Centro y Bajío)", en: "ETN / Primera Plus (Central & Bajio)" },
       emoji: "🔴",
       companies: MEXICAN_BUS_COMPANIES.filter(c => ["etn", "primera-plus"].includes(c.id)),
     },
     {
-      title: { es: "Lineas independientes", en: "Independent lines" },
+      title: { es: "Líneas independientes", en: "Independent lines" },
       emoji: "🚌",
       companies: MEXICAN_BUS_COMPANIES.filter(c =>
         !["ado", "occ", "au", "estrella-blanca", "chihuahuenses", "futura", "transportes-del-norte", "elite", "etn", "primera-plus"].includes(c.id)
@@ -70,12 +70,12 @@ export default function BusCompanyGrid({ compact = false }: BusCompanyGridProps)
       <div className="text-center">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-arena-900 mb-2">
           {locale === "es"
-            ? "Compara +20 lineas de autobus"
+            ? "Compara +20 líneas de autobús"
             : "Compare 20+ bus lines"}
         </h2>
         <p className="text-arena-500 text-sm md:text-base max-w-2xl mx-auto">
           {locale === "es"
-            ? "Todas las lineas de Mexico en un solo lugar: ADO, ETN, Estrella Blanca, Chihuahuenses, OCC, Primera Plus y mas"
+            ? "Todas las líneas de México en un solo lugar: ADO, ETN, Estrella Blanca, Chihuahuenses, OCC, Primera Plus y más"
             : "All Mexico bus lines in one place: ADO, ETN, Estrella Blanca, Chihuahuenses, OCC, Primera Plus and more"}
         </p>
       </div>
@@ -139,7 +139,7 @@ export default function BusCompanyGrid({ compact = false }: BusCompanyGridProps)
           <svg className="w-4 h-4 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
           </svg>
-          <span className="font-semibold text-arena-700">{MEXICAN_BUS_COMPANIES.length} {locale === "es" ? "lineas" : "lines"}</span>
+          <span className="font-semibold text-arena-700">{MEXICAN_BUS_COMPANIES.length} {locale === "es" ? "líneas" : "lines"}</span>
         </div>
         <span className="text-arena-300">•</span>
         <span>{locale === "es" ? "Busqueda segura y gratuita" : "Safe & free search"}</span>

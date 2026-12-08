@@ -13,7 +13,7 @@ export async function generateMetadata({ params: { locale } }: { params: { local
     ? "Rutas entre ciudades de México | Vuelos y bus"
     : "Routes in Mexico | Flights and buses";
   const description = locale === "es"
-    ? "Compara como viajar entre ciudades de Mexico: vuelos, autobuses, tiempos, distancias y precios. CDMX, Cancun, Guadalajara, Monterrey y mas de 50 rutas."
+    ? "Compara como viajar entre ciudades de México: vuelos, autobuses, tiempos, distancias y precios. CDMX, Cancún, Guadalajara, Monterrey y más de 50 rutas."
     : "Compare how to travel between Mexican cities: flights, buses, travel times, distances and prices. Mexico City, Cancun, Guadalajara, Monterrey and 50+ routes.";
   return {
     title,
