@@ -181,8 +181,8 @@ export default function DestinationsGuide({ locale }: Props) {
         </h3>
         <p className="text-arena-700 leading-relaxed mb-4">
           {t3(locale,
-            "Con 11+ destinos en el sitio es fácil abrumarse. Estas preguntas rapidas te ayudan a reducir la lista:",
-            "With 11+ destinations on the site it's easy to feel overwhelmed. These quick questions help you narrow down:"
+            "Con más de 20 destinos en el sitio es fácil abrumarse. Estas preguntas rápidas te ayudan a reducir la lista:",
+            "With more than 20 destinations on the site it's easy to feel overwhelmed. These quick questions help you narrow down:"
           )}
         </p>
         <div className="not-prose grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
@@ -202,9 +202,9 @@ export default function DestinationsGuide({ locale }: Props) {
               {t3(locale, "☀️ ¿En que época viajas?", "☀️ When are you traveling?")}
             </h4>
             <ul className="text-sm text-arena-700 space-y-1">
-              <li><strong>{t3(locale, "Invierno (dic-mar):", "Winter (Dec-Mar):")}</strong> {t3(locale, "Cualquier destino; época ideal pero más cara.", "Any destination; ideal time but pricier.")}</li>
+              <li><strong>{t3(locale, "Invierno (dic-mar):", "Winter (Dec-Mar):")}</strong> {t3(locale, "Cualquier destino; temporada de ballenas en Baja California y Bahía de Banderas. Época ideal pero más cara.", "Any destination; whale season in Baja California and Banderas Bay. Ideal time but pricier.")}</li>
               <li><strong>{t3(locale, "Primavera (abr-jun):", "Spring (Apr-Jun):")}</strong> {t3(locale, "Bajío e interior (CDMX, Oaxaca). Evita costas por calor extremo.", "Bajio and interior. Avoid coasts due to extreme heat.")}</li>
-              <li><strong>{t3(locale, "Verano (jul-sep):", "Summer (Jul-Sep):")}</strong> {t3(locale, "Baja California (ballenas). Evita Caribe por huracanes.", "Baja California (whales). Avoid Caribbean due to hurricanes.")}</li>
+              <li><strong>{t3(locale, "Verano (jul-sep):", "Summer (Jul-Sep):")}</strong> {t3(locale, "Holbox e Isla Mujeres para nadar con el tiburón ballena (de junio a septiembre). Es temporada de huracanes: reserva con cancelación flexible.", "Holbox and Isla Mujeres to swim with whale sharks (June to September). It is hurricane season: book with flexible cancellation.")}</li>
               <li><strong>{t3(locale, "Otoño (oct-nov):", "Fall (Oct-Nov):")}</strong> {t3(locale, "Oaxaca (Día de Muertos), CDMX, Bajío.", "Oaxaca (Day of the Dead), CDMX, Bajio.")}</li>
             </ul>
           </div>
