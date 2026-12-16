@@ -31,8 +31,8 @@ export default function WhyMexicoSection({ locale }: Props) {
           <div className="prose prose-arena prose-lg max-w-none">
             <p className="text-arena-700 leading-relaxed">
               {t3(locale,
-                "Con 32 estados, dos océanos, 11 sitios Patrimonio Mundial de la UNESCO, 177 Pueblos Mágicos y una gastronomía reconocida como Patrimonio Cultural Inmaterial de la Humanidad, México es uno de los destinos más diversos del planeta. Aquí puedes esquiar en un volcán por la mañana, bucear en un cenote al mediodía y ver luciérnagas en un bosque al anochecer, todo en la misma semana.",
-                "With 32 states, two oceans, 11 UNESCO World Heritage sites, 177 Pueblos Magicos and a cuisine recognized as Intangible Cultural Heritage of Humanity, Mexico is one of the world's most diverse destinations. You can ski down a volcano in the morning, dive a cenote at noon and watch fireflies in a forest at dusk, all in the same week."
+                "Con 32 estados, dos océanos, 11 sitios Patrimonio Mundial de la UNESCO, 177 Pueblos Mágicos y una gastronomía reconocida como Patrimonio Cultural Inmaterial de la Humanidad, México es uno de los destinos más diversos del planeta. En una misma semana puedes subir al cráter de un volcán como el Nevado de Toluca, nadar en un cenote de Yucatán y ver luciérnagas en un bosque de Tlaxcala.",
+                "With 32 states, two oceans, 11 UNESCO World Heritage sites, 177 Pueblos Magicos and a cuisine recognized as Intangible Cultural Heritage of Humanity, Mexico is one of the world's most diverse destinations. In a single week you can hike to the crater of a volcano like Nevado de Toluca, swim in a Yucatan cenote and watch fireflies in a Tlaxcala forest."
               )}
             </p>
 

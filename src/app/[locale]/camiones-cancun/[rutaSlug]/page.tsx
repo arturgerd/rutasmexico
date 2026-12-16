@@ -263,18 +263,26 @@ export default async function CamionRutaPage({
                 : `Look for the sign “${route.sign}” in the windshield. The number alone isn't enough: several routes share a code.`}
             </li>
             <li>
-              {isEs
-                ? `Paga $${route.fareMxn} en efectivo al chofer cuando subas. No hay boleto de vuelta ni trasbordo gratuito.`
-                : `Pay MX$${route.fareMxn} in cash to the driver as you board. There's no return ticket and no free transfer.`}
+              {route.payment === "mobi"
+                ? isEs
+                  ? `Paga $${route.fareMxn} con tarjeta Mobi, app Mobi o tarjeta bancaria sin contacto: esta ruta no acepta efectivo. Con tarjeta o app Mobi el siguiente camión dentro de 3 horas cuesta $7.50.`
+                  : `Pay MX$${route.fareMxn} with a Mobi card, the Mobi app or a contactless bank card: this route takes no cash. With a Mobi card or the app, your next bus within 3 hours costs MX$7.50.`
+                : isEs
+                  ? `Paga $${route.fareMxn} en efectivo al chofer cuando subas. No hay boleto de vuelta ni trasbordo gratuito.`
+                  : `Pay MX$${route.fareMxn} in cash to the driver as you board. There's no return ticket and no free transfer.`}
             </li>
             <li>
               {route.allDay
                 ? isEs
                   ? "Esta ruta circula las 24 horas, así que también funciona de madrugada."
                   : "This route runs around the clock, so it works in the small hours too."
-                : isEs
-                  ? "Esta ruta no es de 24 horas: al caer la noche deja de circular y la alternativa es taxi."
-                  : "This is not a 24 h route: it stops running at nightfall and a taxi is the alternative."}
+                : route.payment === "mobi"
+                  ? isEs
+                    ? `No es de 24 horas: ${l(route.schedule, locale).charAt(0).toLowerCase()}${l(route.schedule, locale).slice(1)}. De madrugada, el R2 o taxi.`
+                    : `Not a 24 h route: ${l(route.schedule, locale).charAt(0).toLowerCase()}${l(route.schedule, locale).slice(1)}. In the small hours, the R2 or a taxi.`
+                  : isEs
+                    ? "Esta ruta no es de 24 horas: al caer la noche deja de circular y la alternativa es taxi."
+                    : "This is not a 24 h route: it stops running at nightfall and a taxi is the alternative."}
             </li>
             <li>
               {isEs

@@ -57,24 +57,24 @@ export default async function CamionesCancunPage({
         ? "¿Cuánto cuesta el camión en Cancún?"
         : "How much is the bus in Cancún?",
       a: isEs
-        ? "Diez pesos dentro de la ciudad y doce pesos si la ruta entra al bulevar Kukulcán, en la Zona Hotelera. Se paga en efectivo al subir, directo al chofer, y conviene llevar monedas o billetes chicos: no siempre hay cambio de doscientos. No hay boleto de ida y vuelta ni transbordo gratuito, cada camión que tomas se paga aparte."
-        : "Ten pesos within the city and twelve pesos if the route enters Kukulcán Boulevard in the Hotel Zone. You pay cash on boarding, straight to the driver, and small notes or coins help: change for a 200 isn't guaranteed. There are no return tickets and no free transfers — every bus you board is paid separately.",
+        ? "Diez pesos dentro de la ciudad y doce pesos si la ruta entra al bulevar Kukulcán, en la Zona Hotelera, pagados en efectivo al chofer (lleva monedas o billetes chicos). La excepción es el R1: desde noviembre de 2026 opera como Mobi, cuesta 18 pesos y no acepta efectivo, solo tarjeta Mobi, app Mobi o tarjeta bancaria sin contacto. En las rutas de efectivo no hay transbordo gratuito; con Mobi, el segundo viaje dentro de 3 horas cuesta 7.50."
+        : "Ten pesos within the city and twelve pesos if the route enters Kukulcán Boulevard in the Hotel Zone, paid in cash to the driver (bring coins or small notes). The exception is the R1: since November 2026 it runs as part of Mobi, costs 18 pesos and takes no cash, only a Mobi card, the Mobi app or a contactless bank card. Cash routes have no free transfers; with Mobi, a second ride within 3 hours costs 7.50.",
     },
     {
       q: isEs
         ? "¿Qué camión va del centro a la Zona Hotelera?"
         : "Which bus goes from downtown to the Hotel Zone?",
       a: isEs
-        ? `El R1 y el R2 son los dos habituales y circulan las 24 horas. También entran a Kukulcán el R10, el R15, el R27 y varias variantes del R2. En total hay ${hotelZone.length} rutas que llegan a la Zona Hotelera. Una vez sobre el bulevar da bastante igual cuál tomes: todas recorren el mismo eje, sólo cambia por dónde vienen antes.`
-        : `The R1 and R2 are the usual pair and both run around the clock. The R10, R15, R27 and several R2 variants also enter Kukulcán. In total ${hotelZone.length} routes reach the Hotel Zone. Once you're on the boulevard it barely matters which one you take: they all run the same axis, they only differ in how they got there.`,
+        ? `El R1 y el R2 son los dos habituales: el R2 circula las 24 horas y el R1, de 4:00 a 2:00 y solo con pago electrónico Mobi. También entran a Kukulcán el R10, el R15, el R27 y varias variantes del R2. En total hay ${hotelZone.length} rutas que llegan a la Zona Hotelera. Una vez sobre el bulevar da bastante igual cuál tomes: todas recorren el mismo eje, sólo cambia por dónde vienen antes.`
+        : `The R1 and R2 are the usual pair: the R2 runs around the clock and the R1 from 4:00 to 2:00, cashless via Mobi. The R10, R15, R27 and several R2 variants also enter Kukulcán. In total ${hotelZone.length} routes reach the Hotel Zone. Once you're on the boulevard it barely matters which one you take: they all run the same axis, they only differ in how they got there.`,
     },
     {
       q: isEs
         ? "¿Hay camiones de noche en Cancún?"
         : "Do buses run at night in Cancún?",
       a: isEs
-        ? `Sí, pero sólo en el corredor de la Zona Hotelera: ${allDayCount} rutas de las 31 operan de forma continua las 24 horas, encabezadas por el R1 y el R2. Las rutas puramente urbanas dejan de circular al caer la noche y a partir de ahí la alternativa es taxi. El R27 se acerca pero no es de 24 h: sus últimas corridas rondan las 23:30.`
-        : `Yes, but only along the Hotel Zone corridor: ${allDayCount} of the 31 routes run continuously around the clock, led by the R1 and R2. Purely city routes stop at nightfall and from then on a taxi is the alternative. The R27 comes close but is not a 24 h route: its last runs are around 23:30.`,
+        ? `Sí, pero sólo en el corredor de la Zona Hotelera: ${allDayCount} rutas de las 31 operan de forma continua las 24 horas, encabezadas por el R2. El R1 ya no es de 24 horas: desde noviembre de 2026 circula de 4:00 a 2:00. Las rutas puramente urbanas dejan de circular al caer la noche y a partir de ahí la alternativa es taxi. El R27 se acerca pero no es de 24 h: sus últimas corridas rondan las 23:30.`
+        : `Yes, but only along the Hotel Zone corridor: ${allDayCount} of the 31 routes run continuously around the clock, led by the R2. The R1 is no longer a 24 h route: since November 2026 it runs from 4:00 to 2:00. Purely city routes stop at nightfall and from then on a taxi is the alternative. The R27 comes close but is not a 24 h route: its last runs are around 23:30.`,
     },
     {
       q: isEs
@@ -97,8 +97,8 @@ export default async function CamionesCancunPage({
         ? "¿Se puede pagar el camión con tarjeta?"
         : "Can I pay the bus by card?",
       a: isEs
-        ? "No. Es efectivo al chofer, en pesos mexicanos. Algunas unidades tienen validador pero en la práctica el pago sigue siendo en mano. Ten cambio antes de subir: si sólo traes billetes grandes es probable que el chofer no pueda cobrarte."
-        : "No. It's cash to the driver, in Mexican pesos. Some vehicles have a validator but in practice payment is still by hand. Have change before boarding: with only large notes the driver likely can't take your fare.",
+        ? "En casi todas las rutas, no: es efectivo al chofer, en pesos mexicanos, y conviene llevar cambio. La excepción es el R1, que desde noviembre de 2026 opera como Mobi y solo acepta pago electrónico: tarjeta Mobi ($35 en OXXO y otras tiendas), app Mobi o tarjeta bancaria sin contacto."
+        : "On almost every route, no: it's cash to the driver, in Mexican pesos, so carry change. The exception is the R1, which since November 2026 runs as part of Mobi and only takes electronic payment: a Mobi card (MX$35 at OXXO and other stores), the Mobi app or a contactless bank card.",
     },
   ];
 
@@ -234,10 +234,10 @@ export default async function CamionesCancunPage({
                   : "Five different routes advertise as R2 and leave from different neighbourhoods. What tells you where the bus is going is the windshield sign: Hoteles, Kabah, Walmart, Puerto Juárez. If it says Hoteles, it enters the Hotel Zone.",
               },
               {
-                title: isEs ? "Se paga en efectivo, al subir" : "Cash, as you board",
+                title: isEs ? "Casi siempre en efectivo, al subir" : "Mostly cash, as you board",
                 body: isEs
-                  ? "Diez pesos por la ciudad, doce hacia la Zona Hotelera. Directo al chofer y sin boleto de vuelta. Cada trasbordo se paga otra vez, así que un viaje con cambio de camión te sale al doble."
-                  : "Ten pesos around town, twelve towards the Hotel Zone. Straight to the driver, no return ticket. Every transfer is paid again, so a trip with a change of bus costs double.",
+                  ? "Diez pesos por la ciudad, doce hacia la Zona Hotelera, directo al chofer y sin boleto de vuelta. Ojo con el R1: ya es Mobi, cuesta dieciocho y no acepta efectivo, solo tarjeta Mobi, app o tarjeta bancaria sin contacto."
+                  : "Ten pesos around town, twelve towards the Hotel Zone, straight to the driver, no return ticket. Watch out for the R1: it is now Mobi, costs eighteen and takes no cash, only a Mobi card, the app or a contactless bank card.",
               },
               {
                 title: isEs ? "En Kukulcán no esperes un número concreto" : "On Kukulcán, don't wait for a specific number",

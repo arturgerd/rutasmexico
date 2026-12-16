@@ -18,7 +18,9 @@ export default async function Image({ params }: { params: { locale: string; slug
 
   const locale = params.locale as Locale;
   const title = localize(post.title, locale);
-  const featured = post.featuredImage;
+  // Solo fotos remotas (Unsplash): las locales (/images/blog/*.webp, de Commons) no se pueden
+  // pintar aqui -- Satori no resuelve rutas relativas ni lee WebP -- y quedan con el fondo de marca.
+  const featured = post.featuredImage?.startsWith("http") ? post.featuredImage : null;
 
   return new ImageResponse(
     (

@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-08-18",
+  "lastReviewed": "2026-12-15",
   "attribution": "Trazos derivados de OpenStreetMap (ODbL) mediante ruteo OSRM. Códigos, letreros y tarifas de referencia pública del transporte urbano de Cancún.",
   "generatedAt": "2026-08-18",
   "routes": [
@@ -12,21 +12,22 @@
         "en": "Rehoyada · Hotel Zone"
       },
       "sign": "Hoteles · Tulum · Rehoyada",
-      "operator": "Autocar / Turicún",
+      "operator": "Mobi (Imoveqroo)",
       "vehicleType": "autobus",
       "coverage": "hotelera",
-      "fareMxn": 12,
+      "fareMxn": 18,
       "fareConfidence": "verified",
-      "fareCheckedOn": "2026-08-22",
-      "allDay": true,
+      "fareCheckedOn": "2026-12-15",
+      "payment": "mobi",
+      "allDay": false,
       "schedule": {
-        "es": "Servicio continuo las 24 horas",
-        "en": "Runs around the clock, 24 hours"
+        "es": "Todos los días de 4:00 a 2:00; la última unidad sale del km 20 a la 1:00",
+        "en": "Daily from 4:00 to 2:00; the last bus leaves km 20 at 1:00"
       },
       "color": "#C31F17",
       "notes": {
-        "es": "La más usada por quien se hospeda en Kukulcán. Junto con el R2 no para en toda la noche. Dentro de la Zona Hotelera cualquier unidad que vaya en tu sentido te sirve: no tienes que esperar un número concreto.",
-        "en": "The one most visitors end up taking. Together with the R2 it runs all night. Inside the Hotel Zone any bus heading your way will do, so there is no need to wait for a specific number."
+        "es": "Desde el 16 de noviembre de 2026 opera como Mobi: no acepta efectivo. Pagas con la tarjeta Mobi ($35 en OXXO, 7-Eleven y otras tiendas), con la app Mobi (tarjeta virtual gratis con código QR) o con tarjeta bancaria sin contacto. Con tarjeta o app Mobi, el segundo viaje dentro de 3 horas cuesta $7.50 y el tercero y cuarto son gratis; la tarjeta bancaria cobra $18 en cada abordaje. Dentro de la Zona Hotelera retorna en el km 20, a la altura del Westin.",
+        "en": "Since 16 November 2026 it runs as part of Mobi: no cash accepted. Pay with a Mobi card (MX$35 at OXXO, 7-Eleven and other stores), the Mobi app (free virtual card with a QR code) or a contactless bank card. With a Mobi card or the app, a second ride within 3 hours costs MX$7.50 and the third and fourth are free; a bank card is charged MX$18 every time you board. In the Hotel Zone it turns back at km 20, by the Westin."
       },
       "bounds": [
         -86.84688,

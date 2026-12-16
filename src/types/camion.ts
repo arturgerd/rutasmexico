@@ -38,6 +38,8 @@ export interface CamionRoute {
    */
   fareConfidence: "verified" | "approx";
   fareCheckedOn: string;
+  /** "mobi": pago electronico (tarjeta/app Mobi o bancaria sin contacto), sin efectivo. Si falta, efectivo al chofer. */
+  payment?: "efectivo" | "mobi";
   allDay: boolean;
   schedule: LocalizedString;
   color: string;

@@ -321,8 +321,8 @@ export default async function AeropuertoCancunPage({
             </h2>
             <p className="leading-relaxed text-arena-800">
               {isEs
-                ? "Si llegaste en ADO, estás en la terminal del centro y todavía te falta el último tramo. Lo hace el camión urbano: diez pesos por la ciudad, doce si entra a Kukulcán, en efectivo al chofer. El R1 y el R2 pasan las 24 horas y son los que usa casi todo el mundo."
-                : "If you came by ADO you are at the downtown terminal with one leg still to go. The city bus covers it: ten pesos around town, twelve if it enters Kukulcán, cash to the driver. The R1 and R2 run around the clock and are what almost everyone takes."}
+                ? "Si llegaste en ADO, estás en la terminal del centro y todavía te falta el último tramo. Lo hace el camión urbano: diez pesos por la ciudad y doce si entra a Kukulcán, en efectivo al chofer. El R2 pasa las 24 horas; el R1 opera desde noviembre de 2026 como Mobi, de 4:00 a 2:00, cuesta dieciocho pesos y solo acepta tarjeta Mobi, app o tarjeta bancaria sin contacto."
+                : "If you came by ADO you are at the downtown terminal with one leg still to go. The city bus covers it: ten pesos around town and twelve if it enters Kukulcán, cash to the driver. The R2 runs around the clock; since November 2026 the R1 is part of Mobi, runs 4:00 to 2:00, costs eighteen pesos and only takes a Mobi card, the app or a contactless bank card."}
             </p>
             <Link
               href={`/${locale}/camiones-cancun`}
