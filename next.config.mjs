@@ -78,17 +78,23 @@ const nextConfig = {
     //   gtag/GA, AdSense, Travelpayouts (tp.media + emrldco.com), Unsplash images.
     // Inline scripts are allowed via 'unsafe-inline' because Next.js streams server actions
     // and the AdSense init snippet needs it; tighten with nonces if/when we move off SSR streams.
+    // AdSense aprobado el 8/12/2026 y activado el 15/12: al prender el script, la CSP
+    // bloqueaba la calidad de trafico de Google (*.adtrafficquality.google, que detecta
+    // clics invalidos: bloquearla puede bajar el llenado y los pagos) y los mensajes de
+    // privacidad (fundingchoicesmessages.google.com). Dominios segun la guia de CSP de
+    // AdSense; adservice/googleadservices los piden los anuncios de conversion.
+    const GOOGLE_ADS = "https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://*.googleadservices.com https://adservice.google.com https://www.google.com https://*.gstatic.com";
     const csp = [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://tp.media https://emrldco.com https://*.tp.media",
+      `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://tp.media https://emrldco.com https://*.tp.media ${GOOGLE_ADS}`,
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://emrldco.com",
       // El widget de Travelpayouts crea un worker desde blob: (sin esto cae al
       // fallback de script-src y el navegador lo bloquea).
       "worker-src 'self' blob:",
       "font-src 'self' https://fonts.gstatic.com data:",
-      "img-src 'self' data: blob: https://images.unsplash.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.google.com https://*.doubleclick.net https://tp.media https://*.tile.openstreetmap.org https://tile.openstreetmap.org",
-      "connect-src 'self' https://www.google-analytics.com https://*.googletagmanager.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://tp.media https://emrldco.com https://www.travelpayouts.com",
-      "frame-src 'self' https://*.googlesyndication.com https://*.doubleclick.net https://tp.media https://www.google.com https://maps.google.com",
+      `img-src 'self' data: blob: https://images.unsplash.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.google.com https://*.doubleclick.net https://tp.media https://*.tile.openstreetmap.org https://tile.openstreetmap.org ${GOOGLE_ADS}`,
+      `connect-src 'self' https://www.google-analytics.com https://*.googletagmanager.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://tp.media https://emrldco.com https://www.travelpayouts.com ${GOOGLE_ADS}`,
+      `frame-src 'self' https://*.googlesyndication.com https://*.doubleclick.net https://tp.media https://www.google.com https://maps.google.com ${GOOGLE_ADS}`,
       "object-src 'none'",
       "base-uri 'self'",
       "form-action 'self'",
