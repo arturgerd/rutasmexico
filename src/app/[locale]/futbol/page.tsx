@@ -11,8 +11,8 @@ export async function generateMetadata({ params: { locale } }: { params: { local
     "Liga MX & Leagues Cup 2026 — Schedule, Times & Stadiums"
   );
   const description = t3(locale,
-    "Resultados y próximos partidos de la Liga MX (Apertura 2026) y la Leagues Cup: horarios en hora del centro de México, estadio y ciudad de cada partido, con guías para viajar a verlos.",
-    "Liga MX (Apertura 2026) and Leagues Cup results and upcoming fixtures: kickoff times in Mexico City time, stadium and city for every match, plus travel guides to see them live."
+    "Resultados y próximos partidos de la Liga MX (Apertura 2026 y Clausura 2027) y la Leagues Cup: horarios en hora del centro de México, estadio y ciudad de cada partido, con guías para viajar a verlos.",
+    "Liga MX (Apertura 2026 and Clausura 2027) and Leagues Cup results and upcoming fixtures: kickoff times in Mexico City time, stadium and city for every match, plus travel guides to see them live."
   );
   return {
     title,
@@ -138,8 +138,8 @@ export default async function FutbolPage({ params: { locale } }: { params: { loc
           </h1>
           <p className="text-arena-300 max-w-3xl leading-relaxed">
             {t3(locale,
-              "Horarios, sedes y resultados de la Liga MX (Apertura 2026) y de la Leagues Cup, el torneo entre clubes de la Liga MX y la MLS. Todos los horarios están en hora del centro de México. Si planeas viajar a un partido, revisa nuestras guías de vuelos, autobuses y destinos para armar la ruta.",
-              "Kickoff times, stadiums and results for Liga MX (Apertura 2026) and the Leagues Cup, the tournament between Liga MX and MLS clubs. All times are Mexico City time. Planning to travel to a match? Check our flight, bus and destination guides to plan the trip."
+              "Horarios, sedes y resultados de la Liga MX (Apertura 2026 y Clausura 2027) y de la Leagues Cup, el torneo entre clubes de la Liga MX y la MLS. Todos los horarios están en hora del centro de México. Si planeas viajar a un partido, revisa nuestras guías de vuelos, autobuses y destinos para armar la ruta.",
+              "Kickoff times, stadiums and results for Liga MX (Apertura 2026 and Clausura 2027) and the Leagues Cup, the tournament between Liga MX and MLS clubs. All times are Mexico City time. Planning to travel to a match? Check our flight, bus and destination guides to plan the trip."
             )}
           </p>
           <p className="text-arena-500 text-xs mt-4">

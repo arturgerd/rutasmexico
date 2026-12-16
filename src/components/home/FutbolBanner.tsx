@@ -40,8 +40,8 @@ export default function FutbolBanner({ locale }: { locale: string }) {
             <p className="text-white/85 text-base md:text-lg max-w-2xl leading-relaxed">
               {t3(
                 locale,
-                "Calendario y resultados del Apertura 2026 y de la Leagues Cup: horarios en hora del centro de México, estadio y ciudad de cada partido. Y si te animas a ir, tenemos las guías de vuelos, autobuses y hoteles para llegar al estadio.",
-                "Apertura 2026 and Leagues Cup schedules and results: kickoff times in Mexico City time, stadium and city for every match. And if you feel like going, our flight, bus and hotel guides get you to the stadium."
+                "Resultados del Apertura 2026, calendario del Clausura 2027 y la Leagues Cup: horarios en hora del centro de México, estadio y ciudad de cada partido. Y si te animas a ir, tenemos las guías de vuelos, autobuses y hoteles para llegar al estadio.",
+                "Apertura 2026 results, the Clausura 2027 schedule and the Leagues Cup: kickoff times in Mexico City time, stadium and city for every match. And if you feel like going, our flight, bus and hotel guides get you to the stadium."
               )}
             </p>
           </div>
